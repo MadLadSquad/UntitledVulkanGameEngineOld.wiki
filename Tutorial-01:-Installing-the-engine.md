@@ -1,0 +1,35 @@
+# Prerequisites
+To install and use the engine you will need some software. Hardware wise you will need an OpenGL3 and up and Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
+## CMake
+To build the UntitledVulkanGameEngine you are going to need CMake, which is a program that generates project files for different platforms and IDEs
+## Git 
+We recommend installing git. Navigate to git's page and download git. Go through the installer, the default configuration will suit us well but you can still modify it however you like
+## Git LFS 
+This repository stores binary files which means that we are using a system called Git LFS(Git Large File Storage). Go to the git lfs webpage and download it. If you are using a Git GUI client in most cases you won't have to worry about LFS but if you are not you will need to use the command line
+# Downloading the project
+Now that everything has been set up you can download the project. Open you git terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive` this will clone the repository to a folder. Next you need to download the VulkanSDK from [here](https://vulkan.lunarg.com/sdk/home) selecting the `1.2.154.1` version. Finally cut the contents of the folder named after the SDK version and paste it in it's place.
+## Running code
+Open the CMake GUI and generate your project files for your given System or IDE. Next you are going to need to modify your uvproj.yaml in the game folder that by default would look like this:
+```yaml
+name: Game
+renderer-subsystem: Legacy
+package-type: Windows
+version: 1.0.0
+engine-version: 1.2.0
+production: false
+dependency-modules: 
+  -engine
+  -online-subsystem
+  -editor
+plugins:
+  -untitled-sctipt
+```
+Changing the `renderer-subsystem` object to Modern will change the graphics API to Vulkan, changing the `package-type` to Windows or Linux will change your generated files to be Linux or Windows compatible. Now after we modified our project file we can generate our files.
+## Generating files
+Generated files are important for the functioning of the game project. To generate files navigate to the programs folder and build the BuildTool project, then run it.
+
+![](https://cdn.discordapp.com/attachments/747210943188041861/776859450966933584/unknown.png)
+
+Select 1, and enter file location. Because we are using the template game project you can type in "default", this will generate the required files. Now you can run 
+# End notes
+And you are done, you can now use your engine. One final note is that we are going to be releasing more OS specific install guides so in the future any platform specific problems will be solved in those guides.

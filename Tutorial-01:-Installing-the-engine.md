@@ -6,10 +6,16 @@ To build the UntitledVulkanGameEngine you are going to need CMake, which is a pr
 We recommend installing git. Navigate to git's page and download git. Go through the installer, the default configuration will suit us well but you can still modify it however you like
 ## Git LFS 
 This repository stores binary files which means that we are using a system called Git LFS(Git Large File Storage). Go to the git lfs webpage and download it. If you are using a Git GUI client in most cases you won't have to worry about LFS but if you are not you will need to use the command line
+## Windows prerequisites
+Along with the software listed above you are also going to need make which means that you are going to need MinGW which is a collection of GNU tools ported to Windows
+## Linux prerequisites
+On Linux you are going to need GNU GCC and GNU Make as well as the software listed above. Different distros come with different packages installed and for some(like ubuntu) the engine will not compile if you have not installed all X11 dev packages so make sure X11 developer packages are installed
 # Downloading the project
 Now that everything has been set up you can download the project. Open you git terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive` this will clone the repository to a folder. Next you need to download the VulkanSDK from [here](https://vulkan.lunarg.com/sdk/home) selecting the `1.2.154.1` version. Finally cut the contents of the folder named after the SDK version and paste it in it's place.
+## Creating a project 
+Open the root folder and you will see that there is only an engine folder and some files from git. This means that we need to create a project. We recommend using this sample project from us which only contains 2 source files and a fully configured uvproj.yaml file. You can easily add it by doing `git clone https://github.com/MadLadSquad/UVKSampleProject.git .`
 ## Running code
-Open the CMake GUI and generate your project files for your given System or IDE. Next you are going to need to modify your uvproj.yaml in the game folder that by default would look like this:
+Open the CMake GUI and generate your project files for your given System or IDE. Next you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
 ```yaml
 name: Game
 renderer-subsystem: Legacy
@@ -22,7 +28,7 @@ dependency-modules:
   -online-subsystem
   -editor
 plugins:
-  -untitled-sctipt
+  -untitled-script
 ```
 Changing the `renderer-subsystem` object to Modern will change the graphics API to Vulkan, changing the `package-type` to Windows or Linux will change your generated files to be Linux or Windows compatible. Now after we modified our project file we can generate our files.
 ## Generating files
@@ -32,4 +38,4 @@ Generated files are important for the functioning of the game project. To genera
 
 Select 1, and enter file location. Because we are using the template game project you can type in "default", this will generate the required files. Now you can run 
 # End notes
-And you are done, you can now use your engine. One final note is that we are going to be releasing more OS specific install guides so in the future any platform specific problems will be solved in those guides.
+And you are done, you can now use your engine. We recommend learning how the uvkproj.yaml file works [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file) or diving into [native scripting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-rundown:-Native-Scripting,-Getting-Started)

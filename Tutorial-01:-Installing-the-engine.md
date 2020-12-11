@@ -15,27 +15,16 @@ Now that everything has been set up you can download the project. Open you git t
 ## Creating a project 
 Open the root folder and you will see that there is only an engine folder and some files from git. This means that we need to create a project. We recommend using this sample project from us which only contains 2 source files and a fully configured uvproj.yaml file. You can easily add it by doing `git clone https://github.com/MadLadSquad/UVKSampleProject.git .`
 ## Running code
-Open the CMake GUI and generate your project files for your given System or IDE. Next you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
+Open the CMake and generate your project files for your given System or IDE. Next you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
 ```yaml
 name: Game
 renderer-subsystem: Legacy
-package-type: Windows
 version: 1.0.0
 engine-version: 1.2.0
 production: false
-dependency-modules: 
-  -engine
-  -online-subsystem
-  -editor
-plugins:
-  -untitled-script
 ```
-Changing the `renderer-subsystem` object to Modern will change the graphics API to Vulkan, changing the `package-type` to Windows or Linux will change your generated files to be Linux or Windows compatible. Now after we modified our project file we can generate our files.
+Changing the `renderer-subsystem` object to Modern will change the graphics API to Vulkan. Next you need to go into this directory: `Engine/ThirdParty/glew/auto`. Here we need to make out glew to do this on Windows you use the command `mingw32-make` and on Linux you use the command `make`. After that you need to go to `Engine/ThirdParty/glew` and use the same commands here. Now that we have got everything set up we can now generate our files.
 ## Generating files
-Generated files are important for the functioning of the game project. To generate files navigate to the programs folder and build the BuildTool project, then run it.
-
-![](https://cdn.discordapp.com/attachments/747210943188041861/776859450966933584/unknown.png)
-
-Select 1, and enter file location. Because we are using the template game project you can type in "default", this will generate the required files. Now you can run 
+Generated files are important for the functioning of the game project. To generate those files go to the BuildTool folder and compile it with cmake then run the application. A Game.hpp file will appear in your game's source directory. We will include this in every gameplay class in the later tutorials.
 # End notes
 And you are done, you can now use your engine. We recommend learning how the uvkproj.yaml file works [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file) or diving into [native scripting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-rundown:-Native-Scripting,-Getting-Started)

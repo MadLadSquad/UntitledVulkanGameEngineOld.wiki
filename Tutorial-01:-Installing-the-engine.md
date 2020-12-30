@@ -7,7 +7,7 @@ We recommend installing git. Navigate to git's page and download git. Go through
 ## Git LFS 
 This repository stores binary files which means that we are using a system called Git LFS(Git Large File Storage). Go to the git lfs webpage and download it. If you are using a Git GUI client in most cases you won't have to worry about LFS but if you are not you will need to use the command line
 ## Windows prerequisites
-Along with the software listed above you are also going to need make which means that you are going to need MinGW which is a collection of GNU tools ported to Windows
+Along with the software listed above you are also going to need make which means that you are going to need MinGW which is a collection of GNU tools ported to Windows. You also need to add the MinGW bin folder to your "path" environment variable. Note that for some reason if you are only using MinGW, OpenAL won't work so we have left it disabled in the CMakeLists.txt file
 ## Linux prerequisites
 On Linux you are going to need GNU GCC and GNU Make as well as the software listed above. Different distros come with different packages installed and for some(like ubuntu) the engine will not compile if you have not installed all X11 dev packages so make sure X11 developer packages are installed
 # Downloading the project
@@ -15,7 +15,14 @@ Now that everything has been set up you can download the project. Open you git t
 ## Creating a project 
 Open the root folder and you will see that there is only an engine folder and some files from git. This means that we need to create a project. We recommend using this sample project from us which only contains 2 source files and a fully configured uvproj.yaml file. You can easily add it by doing `git clone https://github.com/MadLadSquad/UVKSampleProject.git .`
 ## Running code
-Open the CMake and generate your project files for your given System or IDE. Next you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
+### Windows with Visual Studio
+If you are using Visual Studio open the folder containing the CMakeLists.txt file in Visual Studio rather than generating a solution
+### Windows/Linux with CLion
+If you are using CLion open the folder containing the CMakeLists.txt with it.
+### Anything else
+Open CMake and generate your project files for your given System or IDE. 
+## Modifying our project files
+Next you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
 ```yaml
 name: Game
 renderer-subsystem: Legacy

@@ -33,5 +33,12 @@ production: false
 Changing the `renderer-subsystem` object to Modern will change the graphics API to Vulkan. Next you need to go into this directory: `Engine/ThirdParty/glew/auto`. Here we need to make out glew to do this on Windows you use the command `mingw32-make` and on Linux you use the command `make`. After that you need to go to `Engine/ThirdParty/glew` and use the same commands here. Now that we have got everything set up we can now generate our files.
 ## Generating files
 Generated files are important for the functioning of the game project. To generate those files go to the BuildTool folder and compile it with cmake then run the application. A Game.hpp file will appear in your game's source directory. We will include this in every gameplay class in the later tutorials.
-# End notes
+## Building our engine
+### Windows with Visual Studio
+When you have the folder opened in the IDE you need to right click on the CMakeLists.txt file and select it as startup then click on the green button at the top labeled start
+### CLion
+When you have the folder opened in the IDE click on the green triangle to start the engine
+### Anything else
+Create a build folder, enter it and open a terminal there. In the terminal type in `cmake ..` and wait for CMake to generate the project file. After that on windows type in `mingw32-make` and on linux `make` to compile and build the engine. After that an application should show up with the name UVKGame. This is our engine ready to be opened
+## End notes
 And you are done, you can now use your engine. We recommend learning how the uvkproj.yaml file works [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file) or diving into [native scripting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-rundown:-Native-Scripting,-Getting-Started)

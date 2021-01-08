@@ -1,12 +1,18 @@
 # Prerequisites
-To install and use the engine you are going to need CMake, git, git LFS, MinGW(Windows), GNU Make(Linux), X11 dev packages and Mesa drivers(Ubuntu and similar). Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
+To install and use the engine you are going to need 
+- CMake
+- git 
+- git LFS 
+- MinGW(Windows) 
+- GNU Make(Linux) 
+- X11 dev packages and Mesa drivers(Ubuntu and similar). Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
 # Downloading the project
 Open your terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive`. This will clone the repository to a folder. Next, you need to download the VulkanSDK from [here](https://vulkan.lunarg.com/sdk/home) selecting the `1.2.154.1` version. Finally cut the contents of the folder named after the SDK version and paste it in its place.
 ## Creating a project 
 Now we need to create a project. We recommend using this sample project from us which only contains 2 source files and a fully configured uvproj.yaml file. You can easily add it by doing `git clone https://github.com/MadLadSquad/UVKSampleProject.git .`
 ## Running code
 ### Configuring GLEW
-Go to the `Engine/ThirdParty/glew/auto` directory and type in `make` on Linux and `mingw32-make` on Windows. Go one folder up and do the same. If for some reason you cannot compile try a second time running `make install` or `mingw32-make install` instead of just `make`.
+Go to the `Engine/ThirdParty/glew/auto` directory and type in `make` on Linux and `mingw32-make` on Windows. Go one folder up and do `make install` on Linux or `mingw32-make install` on Windows
 ### Windows with Visual Studio
 If you are using Visual Studio, open the folder containing the CMakeLists.txt file in it, rather than generating a solution
 ### Windows/Linux with CLion

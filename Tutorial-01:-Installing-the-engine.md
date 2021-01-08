@@ -1,11 +1,19 @@
 # Prerequisites
+First we need to talk about operating systems. This engine is tested primarily on Linux and Windows but because we use a lot of cross platform libraries our code may compile on more systems. Here is a table of how sure we are that it's going to run without a problem
+- Linux(perfect experience because we develop the engine on it)
+- Windows(will probably work without problems though we disabled the audio library for MinGW only users because it wouldn't compile)
+- FreeBSD - will probably run without problems
+- MacOS - will probably run into problems because of apple's decision to not support Vulkan and stoping support for OpenGL
+
 To install and use the engine you are going to need 
 - CMake
 - git 
 - git LFS 
 - MinGW(Windows) 
 - GNU Make(Linux) 
-- X11 dev packages and Mesa drivers(Ubuntu and similar). Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
+- X11 dev packages and Mesa drivers(Ubuntu and similar) 
+
+Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
 # Downloading the project
 Open your terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive`. This will clone the repository to a folder. Next, you need to download the VulkanSDK from [here](https://vulkan.lunarg.com/sdk/home) selecting the `1.2.154.1` version. Finally cut the contents of the folder named after the SDK version and paste it in its place.
 ## Creating a project 

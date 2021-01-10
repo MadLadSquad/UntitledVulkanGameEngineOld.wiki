@@ -37,4 +37,4 @@ And if we want to destroy the whole actor we can use the `destroyActor` function
 registry.destroyActor(act);
 ```
 ## End notes
-Now that you know how to use the ECS we recommend learning about [native scripting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Native-Scripting-1:-Creating-a-simple-actor)
+Now that you know how to use the ECS we recommend learning about [native scripting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Native-Scripting-2:-Creating-a-simple-actor)

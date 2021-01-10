@@ -50,3 +50,7 @@
 - virtual void tick(float deltaTime): calls events every frame in the renderer
 - virtual void beginPlay(): calls events at the creation of the renderer
 - virtual void endPlay(): calls events at the destruction of the renderer
+# Global variables
+- EntityPool pool: the global entity pool
+- Registry registry: the global registry
+- UVKLog logger: the global logger

@@ -18,4 +18,4 @@ As listed before levels are classes that act as the entry point to our game. Lev
 ## Components
 Components are structures that contain data. They don't usually have any functions since any functionality is handled by events and not by the components and actors themselves. 
 ## Ending notes
-And that's it for the theory lesson. In the next one, we are going to look into creating our own actor, manipulating it with the editor, adding events and more!
+Now that you know everything about native scripting theory wise you can go forward to the [next section](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Native-Scripting-2:-Creating-a-simple-actor)

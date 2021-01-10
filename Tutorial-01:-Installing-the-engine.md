@@ -1,5 +1,5 @@
 # Prerequisites
-First we need to talk about operating systems. This engine is tested primarily on Linux and Windows but because we use a lot of cross platform libraries our code may compile on more systems. Here is a table of how sure we are that it's going to run without a problem
+First, we need to talk about operating systems. This engine is tested primarily on Linux and Windows but because we use a lot of cross-platform libraries our code may compile on more systems. Here is a table of how sure we are that it's going to run without a problem
 - Linux(perfect experience because we develop the engine on it)
 - Windows(will probably work without problems though we disabled the audio library for MinGW only users because it wouldn't compile)
 - FreeBSD - will probably run without problems
@@ -21,13 +21,7 @@ Now we need to create a project. We recommend using this sample project from us 
 ## Running code
 ### Configuring GLEW
 Go to the `Engine/ThirdParty/glew/auto` directory and type in `make` on Linux and `mingw32-make` on Windows. Go one folder up and do `make install` on Linux or `mingw32-make install` on Windows
-### Windows with Visual Studio
-If you are using Visual Studio, open the folder containing the CMakeLists.txt file in it, rather than generating a solution
-### Windows/Linux with CLion
-If you are using CLion, open the folder containing the CMakeLists.txt with it.
-### Anything else
-Open CMake and generate your project files for your given System or IDE. 
-## Modifying our project files
+### Modifying our project files
 Next, you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
 ```yaml
 name: Game
@@ -37,8 +31,14 @@ engine-version: 1.2.0
 production: false
 ```
 You can learn more about it [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file)
-## Generating files
-The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in cmake .. and do ./UVKBuildTool
+### Generating files
+The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in cmake .. and do ./UVKBuildTool. This will generate a CMakeLists.txt and a Game.hpp file for your game.
+### Windows with Visual Studio
+If you are using Visual Studio, open the folder containing the CMakeLists.txt file in it, rather than generating a solution
+### Windows/Linux with CLion
+If you are using CLion, open the folder containing the CMakeLists.txt with it.
+### Anything else
+Open CMake and generate your project files for your given System or IDE. 
 ## Building our engine
 ### Windows with Visual Studio
 When you have the folder opened in the IDE you need to right-click on the CMakeLists.txt file and select it as a startup configuration, then click on the green button at the top labelled start.

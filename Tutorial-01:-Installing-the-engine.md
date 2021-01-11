@@ -3,7 +3,7 @@ First, we need to talk about operating systems. This engine is tested primarily 
 - Linux(perfect experience because we develop the engine on it)
 - Windows(will probably work without problems though we disabled the audio library for MinGW only users because it wouldn't compile)
 - FreeBSD - will probably run without problems
-- MacOS - will probably run into problems because of apple's decision to not support Vulkan and stoping support for OpenGL
+- MacOS - Runs with OpenGL but Vulkan doesn't due to Apple not implementing a Vulkan loader as they want all of their developers to develop on Metal
 
 To install and use the engine you are going to need 
 - CMake

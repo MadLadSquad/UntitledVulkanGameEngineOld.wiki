@@ -12,6 +12,7 @@ To install and use the engine you are going to need
 - MinGW(Windows) 
 - GNU Make(Linux) 
 - X11 dev packages and Mesa drivers(Ubuntu and similar) 
+- Vulkan loader(Linux)
 
 Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
 # Downloading the project

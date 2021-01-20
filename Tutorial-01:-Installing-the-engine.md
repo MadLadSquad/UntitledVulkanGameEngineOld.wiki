@@ -38,9 +38,9 @@ production: false
 You can learn more about it [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file)
 ### Generating files
 The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in `cmake ..` and do `./UVKBuildTool`. This will generate a CMakeLists.txt and a Game.hpp file for your game.
-### Windows with Visual Studio
+### Windows with Visual Studio - Windows currently doesn't work
 If you are using Visual Studio, open the folder containing the CMakeLists.txt file in it, rather than generating a solution
-### Windows/Linux with CLion
+### Windows/Linux with CLion - Windows currently doesn't work
 If you are using CLion, open the folder containing the CMakeLists.txt with it.
 ### Anything else
 Open CMake and generate your project files for your given System or IDE. 

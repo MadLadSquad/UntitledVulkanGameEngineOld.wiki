@@ -1,15 +1,19 @@
 # Prerequisites
 First, we need to talk about operating systems. This engine is tested primarily on Linux and Windows but because we use a lot of cross-platform libraries our code may compile on more systems. Here is a table of how sure we are that it's going to run without a problem
 - Linux(perfect experience because we develop the engine on it)
-- Windows(will probably work without problems though we disabled the audio library for MinGW only users because it wouldn't compile)
-- FreeBSD - will probably run without problems
-- MacOS - Runs with OpenGL but Vulkan doesn't due to Apple not implementing a Vulkan loader as they want all of their developers to develop on Metal
+- Windows - Doesn't work with MinGW or MSVC due to the following reasons: 
+  - MSVC reports segmentation faults for pointers which work without problems anywhere else
+  - MSVC has problems with yaml-cpp when opening a configuration files
+  - MinGW doesn't support std::mutex and other parts of the standard threading library
+  - MinGW doesn't support std::filesystem, making the editor not functional
+- FreeBSD - Works without problems
+- MacOS - Runs with OpenGL but Vulkan doesn't due to Apple not implementing a Vulkan loader as they want all of their developers to develop on Metal, however an update with MoltenVK(a conversion layer between Metal and Vulkan) is en route soon.
 
 To install and use the engine you are going to need 
 - CMake
 - git 
 - git LFS 
-- MinGW(Windows) 
+- MinGW(Windows) - windows currently doesn't work
 - GNU Make(Linux) 
 - X11 dev packages and Mesa drivers(Ubuntu and similar) 
 - Vulkan loader(Linux)
@@ -41,7 +45,7 @@ If you are using CLion, open the folder containing the CMakeLists.txt with it.
 ### Anything else
 Open CMake and generate your project files for your given System or IDE. 
 ## Building our engine
-### Windows with Visual Studio
+### Windows with Visual Studio - Windows currently doesn't work
 When you have the folder opened in the IDE you need to right-click on the CMakeLists.txt file and select it as a startup configuration, then click on the green button at the top labelled start.
 ### CLion
 When you have the folder opened in the IDE click on the green triangle to start the engine

@@ -20,12 +20,15 @@ To install and use the engine you are going to need
 
 Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
 # Downloading the project
-Open your terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive`. This will clone the repository to a folder. Next, you need to download the VulkanSDK from [here](https://vulkan.lunarg.com/sdk/home) selecting the `1.2.154.1` version. Finally cut the contents of the folder named after the SDK version and paste it in its place.
+Open your terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive`. This will clone the repository to a folder of your choise and will download the dependencies for the engine
 ## Creating a project 
 Now we need to create a project. We recommend using this sample project from us which only contains 2 source files and a fully configured uvproj.yaml file. You can easily add it by doing `git clone https://github.com/MadLadSquad/UVKSampleProject.git .`
 ## Running code
 ### Configuring GLEW
-Go to the `Engine/ThirdParty/glew/auto` directory and type in `make` on Linux and `mingw32-make` on Windows. Go one folder up and do `make install` on Linux or `mingw32-make install` on Windows
+#### Any good linux distro and MacOS
+Almost all linux distros come with a package for glew so try installing it from the package manager/homebrew
+#### Windows
+On windows you are going to need to compile glew yourself. Go to the `Engine/ThirdParty/glew/auto` and type in `mingw32-make` then go back one directory and type in `mingw32-make install` which will create the headers and libraries needed for linking with glew. If for any reason glew doesn't compile keep in mind that you can always use a precompiled library but compiling it from scratch is prefered
 ### Modifying our project files
 Next, you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
 ```yaml
@@ -37,7 +40,7 @@ production: false
 ```
 You can learn more about it [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file)
 ### Generating files
-The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in `cmake ..` and do `./UVKBuildTool`. This will generate a CMakeLists.txt and a Game.hpp file for your game.
+The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in `cmake ..` and do `./UVKBuildTool --generate`. This will generate a CMakeLists.txt and a Game.hpp file for your game.
 ### Windows with Visual Studio - Windows currently doesn't work
 If you are using Visual Studio, open the folder containing the CMakeLists.txt file in it, rather than generating a solution
 ### Windows/Linux with CLion - Windows currently doesn't work

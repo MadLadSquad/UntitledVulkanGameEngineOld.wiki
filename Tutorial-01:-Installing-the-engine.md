@@ -9,7 +9,8 @@ To install and use the engine you are going to need
 - CMake
 - git 
 - git LFS 
-- MinGW(Windows) - windows currently doesn't work
+- MinGW(Windows) - used to compile GLEW. If you don't want to compile GLEW download the precompiled binaries on the GLEW website
+- Visual Studio/MSVC(Windows)
 - GNU Make(Linux) 
 - X11 dev packages and Mesa drivers(Ubuntu and similar) 
 - Vulkan loader(Linux)
@@ -39,13 +40,13 @@ You can learn more about it [here](https://github.com/MadLadSquad/UntitledVulkan
 The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in `cmake ..` and do `./UVKBuildTool --generate`. This will generate a CMakeLists.txt and a Game.hpp file for your game.
 ### Windows with Visual Studio - Windows currently doesn't work
 If you are using Visual Studio, open the folder containing the CMakeLists.txt file in it, rather than generating a solution
-### Windows/Linux with CLion - Windows currently doesn't work
+### Windows/Linux with CLion
 If you are using CLion, open the folder containing the CMakeLists.txt with it.
 ### Anything else
 Open CMake and generate your project files for your given System or IDE. 
-## Building our engine
-### Windows with Visual Studio - Windows currently doesn't work
-When you have the folder opened in the IDE you need to right-click on the CMakeLists.txt file and select it as a startup configuration, then click on the green button at the top labelled start.
+## Building the engine
+### Windows with Visual Studio
+Create a folder called `build` and inside of it run `cmake ..` then open the  Visual Studio solution that has been generated. Due to using CMake there is a problem where running a program through the play button on VS will use the build folder as root of the program, however if you run the program executable in `build/<Configuration>/` manually the root directory is going to be where the .exe is.
 ### CLion
 When you have the folder opened in the IDE click on the green triangle to start the engine
 ### Anything else

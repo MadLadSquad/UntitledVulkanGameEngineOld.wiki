@@ -1,6 +1,6 @@
 # Prerequisites
 First, we need to talk about operating systems. This engine is tested primarily on Linux and Windows but because we use a lot of cross-platform libraries our code may compile on more systems. Here is a table of how sure we are that it's going to run without a problem
-- Linux(perfect experience because we develop the engine on it)
+- Linux - perfect experience because we develop the engine on it
 - Windows - Doesn't work with MinGW so you are going to use MSVC as a compiler
 - FreeBSD - Works without problems
 - MacOS - Runs with OpenGL but Vulkan doesn't due to Apple not implementing a Vulkan loader as they want all of their developers to develop on Metal, however an update with MoltenVK(a conversion layer between Metal and Vulkan) is en route soon.

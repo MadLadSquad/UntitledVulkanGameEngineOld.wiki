@@ -1,5 +1,5 @@
 ## Creating a class
-To create a simple game mode class, open up the editor, click on File, New, Game mode. A prompt will come up asking for a name, select the name for the class. We are going to call our game mode `Startup`. This is going to generate our file. Now we are going to need to add events to this game mode.
+To create a simple game mode class, open up the editor, click on `File -> New -> Game mode`. A prompt will come up asking for a name, select the name for the class. We are going to call our game mode `Startup`. This is going to generate our file. Now we are going to need to add events to this game mode.
 ## Adding code to our Game mode class
 So to start we are going to add simple console logging to our game mode
 ```cpp

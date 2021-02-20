@@ -37,10 +37,10 @@ production: false
 ```
 You can learn more about it [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file)
 ### Generating files
-The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in `cmake ..` and do `./UVKBuildTool --generate`. This will generate a CMakeLists.txt and a Game.hpp file for your game.
+The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in `cmake .. -G "Unix Makefiles"`, `make` or `mingw32-make` and do `./UVKBuildTool --generate`. This will generate a CMakeLists.txt and a Game.hpp file for your game. It is important that you use MinGW to compile the build tool as Visual Studio leaves a blank application name for some reason and your generated CMakeLists.txt file will not work!
 ## Building the engine
 ### Windows with Visual Studio
-Create a folder called `build` and inside of it run `cmake ..` then open the  Visual Studio solution that has been generated. Due to using CMake there is a problem where running a program through the play button on VS will use the build folder as root of the program, however if you run the program executable in `build/<Configuration>/` manually the root directory is going to be where the .exe is.
+Create a folder called `build` and inside of it run `cmake ..` then open the  Visual Studio solution that has been generated. Due to using CMake, there is a problem where running a program through the play button on VS will use the build folder as the root of the program, however, if you run the program executable in `build/<Configuration>/` manually the root directory is going to be where the .exe is.
 ### CLion
 When you have the folder opened in the IDE click on the green triangle to start the engine
 ### Anything else

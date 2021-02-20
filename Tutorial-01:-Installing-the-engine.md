@@ -42,8 +42,10 @@ The engine functions on generated files that are created by the build tool. To g
 ### Windows with Visual Studio
 Create a folder called `build` and inside of it run `cmake ..` then open the  Visual Studio solution that has been generated. Due to using CMake, there is a problem where running a program through the play button on VS will use the build folder as the root of the program, however, if you run the program executable in `build/<Configuration>/` manually the root directory is going to be where the .exe is.
 ### CLion
-When you have the folder opened in the IDE click on the green triangle to start the engine
+When you have the folder opened in the IDE click on the green triangle to start the engine. It is important you use MSVC as your compiler on windows
+### Make
+Create a build folder, enter it and open a terminal there. In the terminal type in `cmake ..` and wait for CMake to generate the project file. Use `make` to compile and build the engine. After that, an application should show up with the name Game. This is our engine ready to be opened. Note that using `make` or `mingw32-make` on Windows will not work, the engine compiles but your Audio and Parts of the editor are disabled.
 ### Anything else
-Create a build folder, enter it and open a terminal there. In the terminal type in `cmake ..` and wait for CMake to generate the project file. After that on windows type in `mingw32-make` and on Linux `make` to compile and build the engine. After that, an application should show up with the name UVKGame. This is our engine ready to be opened
+We do not guarantee that any other project type is going to work but as long as it doesn't use mingw on windows it should be fine
 ## End Notes
 And you are done, you can now use your engine. We recommend learning how uvkproj.yaml file works [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file) or diving into [native scripting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-rundown:-Native-Scripting,-Getting-Started)

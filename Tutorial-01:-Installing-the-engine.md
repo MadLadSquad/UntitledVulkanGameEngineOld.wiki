@@ -17,15 +17,17 @@ To install and use the engine you are going to need
 
 Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
 # Downloading the project
-Open your terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive`. This will clone the repository to a folder of your choise and will download the dependencies for the engine
+Open your terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive`. This will clone the repository to a folder of your choice and will download the dependencies for the engine.
+## Before we begin
+Want to skip all configuration steps for Linux or Windows? Go to the root of the engine and run `sh autosetup.sh` on Linux or for Windows run `./autosetup.bat`
 ## Creating a project 
 Now we need to create a project. We recommend using this sample project from us which only contains 2 source files and a fully configured uvproj.yaml file. You can easily add it by doing `git clone https://github.com/MadLadSquad/UVKSampleProject.git .`
 ## Running code
 ### Configuring GLEW
-#### Any good linux distro and MacOS
-Almost all linux distros come with a package for glew so try installing it from the package manager/homebrew
+#### Any good Linux distro and MacOS
+Almost all Linux distros come with a package for glew so try installing it from the package manager/homebrew
 #### Windows
-On windows you are going to need to compile glew yourself. Go to the `Engine/ThirdParty/glew/auto` and type in `mingw32-make` then go back one directory and type in `mingw32-make install` which will create the headers and libraries needed for linking with glew. If for any reason glew doesn't compile keep in mind that you can always use a precompiled library but compiling it from scratch is prefered
+On windows, you are going to need to compile glew yourself. Go to the `Engine/ThirdParty/glew/auto` and type in `mingw32-make` then go back one directory and type in `mingw32-make install` which will create the headers and libraries needed for linking with glew. If for any reason glew doesn't compile keep in mind that you can always use a precompiled library but compiling it from scratch is prefered
 ### Modifying our project files
 Next, you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
 ```yaml

@@ -1,4 +1,4 @@
-A level is at the center of your game. It manages classes such as 
+A level is at the centre of your game. It manages classes such as 
 - Game mode
 - Game state
 - Player state
@@ -14,7 +14,7 @@ As all scriptable objects do a level has 3 events:
 - Tick
 - End
 
-Which are called at the game loop at their respectible time.
+Which are called at the game loop at their respective time.
 ## Structure of a level
 A level can hold the following classes
 - Game mode
@@ -28,6 +28,39 @@ The level also directly uses the following classes
 - Game instance
 
 ## Important level functionality
-It is important to know that the mosg important functionality of a level is to open, close, save and create level files
+It is important to know that the most important function of a level is to open, close, save and create level files. You can programmatically do this by using the save and open level functions. However, do keep in mind the systems you implement that allow players to save levels since you don't want any strange behaviour on their end. With that out of the way here are all the operations you can do with a level:
+```cpp
+class lvl : public UVK::Level 
+{ 
+public:
+    lvl()
+    {
+        MyGameInstance inst; // This is your user-created game instance being instantiated
+        MyGameMode mode; // This is your user-created game mode being instantiated
 
-TODO
+        this->gameInstance = &inst;
+        this->gameMode = &mode; 
+    }
+
+    virtual void beginPlay() override
+    {
+        begin();// This is the begin auto handler that calls all begin functions from the game instance and game mode
+
+        this->open("levellocation.yaml"); // Open Level
+        this->save("levelsavelocation.yaml", "name of the level"); // Location for saving and name of the level
+    }
+
+    virtual void tick(float deltaTime) override
+    {
+        tick(deltaTime); // This is the tick event auto handler that calls all tick functions from the game instance and game mode
+        logger.consoleLog("This happens every frame!", WARNING);
+    }
+
+    virtual void endPlay() override
+    {
+        end(); // This is the end event autohandler that calls all end functions from the game instance and game mode
+        logger.consoleLog("Game has ended", WARNING);
+    }
+};
+
+```

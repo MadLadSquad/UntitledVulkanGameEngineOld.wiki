@@ -46,7 +46,7 @@ public:
 
     virtual void beginPlay() override
     {
-        begin();// This is the begin auto handler that calls all begin functions from the game instance and game mode
+        beginAutohandle();// This is the begin auto handler that calls all begin functions from the game instance and game mode
 
         this->open("levellocation.yaml"); // Open Level
         this->save("levelsavelocation.yaml", "name of the level"); // Location for saving and name of the level
@@ -54,13 +54,13 @@ public:
 
     virtual void tick(float deltaTime) override
     {
-        tick(deltaTime); // This is the tick event auto handler that calls all tick functions from the game instance and game mode
+        tickAutohandle(deltaTime); // This is the tick event auto handler that calls all tick functions from the game instance and game mode
         logger.consoleLog("This happens every frame!", WARNING);
     }
 
     virtual void endPlay() override
     {
-        end(); // This is the end event autohandler that calls all end functions from the game instance and game mode
+        endAutohandle(); // This is the end event autohandler that calls all end functions from the game instance and game mode
         logger.consoleLog("Game has ended", WARNING);
     }
 };

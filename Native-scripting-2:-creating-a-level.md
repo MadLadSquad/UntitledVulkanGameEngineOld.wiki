@@ -5,7 +5,7 @@ A level is at the centre of your game. It manages classes such as
 - Player controller
 - Player default pawn
 
-These classes are used to enable scripting in the game engine
+These classes are used to enable scripting in the game engine.
 
 The level class can also open, close, save and create new level files. But remember `Level files ≠ Levels` because level files are just actors and components saved to a file while Levels are a type of scriptable object.
 ## Events
@@ -27,8 +27,10 @@ The level also directly uses the following classes
 - Renderer
 - Game instance
 
+Note that the level uses auto handler functions to call all tick, begin and end events for the classes accessed by the level class
 ## Important level functionality
-It is important to know that the most important function of a level is to open, close, save and create level files. You can programmatically do this by using the save and open level functions. However, do keep in mind the systems you implement that allow players to save levels since you don't want any strange behaviour on their end. With that out of the way here are all the operations you can do with a level:
+It is important to know that the most important function of a level is to open, close, save and create level files. You can programmatically do this by using the save and open level functions. However, do keep in mind the systems you implement that allow players to save levels since you don't want any strange behaviour on their end.
+## Showcase of our code
 ```cpp
 class lvl : public UVK::Level 
 { 

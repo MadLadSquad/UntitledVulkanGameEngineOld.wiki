@@ -19,7 +19,7 @@ Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatibl
 # Downloading the project
 Open your terminal and type in `git clone https://github.com/Madman10K/UntitledVulkanGameEngine.git --recursive`. This will clone the repository to a folder of your choice and will download the dependencies for the engine.
 ## Before we begin
-Want to skip all configuration steps for Linux or Windows? Go to the root of the engine and run `sh autosetup.sh` on Linux or for Windows run `./autosetup.bat`
+Want to skip all configuration steps for Linux or Windows? Go to the root of the engine and run `sh autosetup.sh` on Linux or for Windows compilation with `mingw32-make` use `./autosetup.bat`, for MSYS make use `./autosetupmsys.bat`
 ## Creating a project 
 Now we need to create a project. We recommend using this sample project from us which only contains 2 source files and a fully configured uvproj.yaml file. You can easily add it by doing `git clone https://github.com/MadLadSquad/UVKSampleProject.git .`
 ## Running code

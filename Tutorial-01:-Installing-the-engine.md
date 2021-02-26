@@ -14,7 +14,7 @@ To install and use the engine you are going to need
 - GNU Make(Linux) 
 - X11 dev packages and Mesa drivers(Ubuntu and similar) 
 - Vulkan loader(Linux)
-- Python3.7(on windows you can download it from [here](ms-windows-store://pdp/?productid=9NJ46SX7X90P) )
+- Python3.7(on windows you can download it from `ms-windows-store://pdp/?productid=9NJ46SX7X90P`)
 
 Hardware-wise you will need an OpenGL3 and up, and a Vulkan 1.2 and up compatible GPU. With that out of the way let's begin!
 # Downloading the project

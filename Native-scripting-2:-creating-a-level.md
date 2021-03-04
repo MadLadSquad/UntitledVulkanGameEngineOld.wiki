@@ -38,7 +38,7 @@ public:
     lvl()
     {
         MyGameInstance* inst = new MyGameInstance(); // This is your user-created game instance being instantiated
-        MyGameMode* mode = new MyGameMode; // This is your user-created game mode being instantiated
+        MyGameMode* mode = new MyGameMode(); // This is your user-created game mode being instantiated
 
         this->gameInstance = &inst;
         this->gameMode = &mode; 

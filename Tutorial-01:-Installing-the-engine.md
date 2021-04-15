@@ -50,5 +50,7 @@ When you have the folder opened in the IDE click on the green triangle to start 
 Create a build folder, enter it and open a terminal there. In the terminal type in `cmake ..` and wait for CMake to generate the project file. Use `make` to compile and build the engine. After that, an application should show up with the name Game. This is our engine ready to be opened. Note that using `make` or `mingw32-make` on Windows will not work, the engine compiles but your Audio and Parts of the editor are disabled.
 ### Anything else
 We do not guarantee that any other project type is going to work but as long as it doesn't use mingw on windows it should be fine
+## Before you run
+Before we can run the engine we need to add our config files. You can learn about the config files in [this tutorial](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Config-files).
 ## End Notes
-And you are done, you can now use your engine. We recommend learning how uvkproj.yaml file works [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file) or diving into [native scripting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-rundown:-Native-Scripting,-Getting-Started)
+And you are done, you can now use your engine. We recommend learning how uvkproj.yaml file works [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Understanding-the-uvproj.yaml-file) or diving into [native scripting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Native-scripting-1:-understanding-the-theory)

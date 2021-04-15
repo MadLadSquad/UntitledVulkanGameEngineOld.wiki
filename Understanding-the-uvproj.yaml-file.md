@@ -7,17 +7,13 @@ As well as generating and packaging your game for distribution the BuildTool cre
 Your project file may look something like this
 ```yaml 
 name: Game
-renderer-subsystem: Legacy
+startup-level: "lvl.yaml"
+startup-level-exists: false
 version: 1.0.0
-engine-version: 1.2.0
-production: false
+engine-version: 1.0.0
 ```
-Let's start by discussing every object here. 
-### name
-Pretty self-explanatory configures your application name.
-### renderer-subsystem
-Defines your rendering API. It can be set to Modern or Legacy, with Modern being Vulkan and Legacy being OpenGL.
-### version and engine-version
-These are version identifiers. They can be useful when migrating to a major version, which breaks old code(engine-version) or when checking if a user has an outdated game (version).
-### production
-If set to true, the build tool will make a production executable by packaging the game's assets and will also parts of the engine that you are not going to need like the Editor.
+## Variables
+- name: string for the name of the program, will be used as the executable's name
+- startup-level: string for the location of the appliction's startup level
+- startup-level-exists: if the boolean is set to false the build tool will generate a level file in the Source folder, if it's set to true it will not generate a level file
+- version and engine-version: normal version identifiers

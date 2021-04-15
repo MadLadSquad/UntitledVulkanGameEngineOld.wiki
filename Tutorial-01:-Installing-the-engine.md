@@ -33,12 +33,14 @@ On windows, you are going to need to compile glew yourself. Go to the `Engine/Th
 Next, you are going to need to modify your uvproj.yaml in the game folder. By default it would look like this:
 ```yaml
 name: Game
-renderer-subsystem: Legacy
+startup-level: "lvl.yaml"
+startup-level-exists: false
 version: 1.0.0
-engine-version: 1.2.0
-production: false
+engine-version: 1.0.0
 ```
 You can learn more about it [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Feature-Rundown:-Understanding-the-uvproj.yaml-file)
+
+One note before you go. After you have generated your level class and main.cpp you need to set `startup-level-exist` to true in order to not get your changes removed from the startup level class when you regenerate your files.
 ### Generating files
 The engine functions on generated files that are created by the build tool. To generate them navigate to the `UVKBuildTool` folder, create a directory called "build", enter it and open a terminal. In the terminal type in `cmake .. -G "Unix Makefiles"`, `make` or `mingw32-make` and do `./UVKBuildTool --generate`. This will generate a CMakeLists.txt and a Game.hpp file for your game. It is important that you use MinGW to compile the build tool as Visual Studio leaves a blank application name for some reason and your generated CMakeLists.txt file will not work!
 ## Building the engine

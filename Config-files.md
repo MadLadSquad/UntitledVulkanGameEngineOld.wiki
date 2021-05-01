@@ -1,8 +1,22 @@
 The engine uses different config files for things like window settings and renderer configuration
-## Location
-These config files are located under your build directory in a folder called Config. This is to ensure that user specific configs don't get added to a commit
 ## Files
-### Config/Settings/Window.yaml
+### AppDir/../uvproj.yaml
+The uvproj.yaml filebis the main project configuration file. It is used by the [UVKBuildTool]() about which you can learn about [here](). The build tool is used to generate files such as your main.cpp, StartupLevel.hpp/.cpp and the Game.hpp. It contains:
+- name: the name of your project and executable
+- startup-level: the location of the first level that loads when the application is opened
+- startup-level-exists: used to prevent the build tool from overriding your StartupLevel changes
+- version: application version
+- engine-version: engine version
+
+Example:
+```yaml
+name: Game
+startup-level: "Levels/MainMenu.yaml"
+startup-level-exists: true
+version: 1.0.0
+engine-version: 1.0.0
+```
+### AppDir/Config/Settings/Window.yaml
 The window config contains information about the user's window. The file contains:
 - image: location for the window icon
 - width: width of the window as an integer of pixels
@@ -18,7 +32,7 @@ height: 768
 fullscreen: false
 window-name: "Untitled Vulkan Game Engine Editor"
 ```
-### Config/Settings/Renderer.yaml
+### AppDir/Config/Settings/Renderer.yaml
 The renderer config file. The file contains:
 - vulkan: a bool to know if vulkan is enabled
 - theme: the config file path
@@ -29,6 +43,6 @@ vulkan: false
 theme: "Theme.yaml"
 ```
 ### Theme configs
-A theme config is a file that specifies styling for the editor. The location for the theme file is specified in `Config/Settings/Renderer.yaml`
+A theme config is a file that specifies styling for the editor. The location for the theme file is specified in `AppDir/Config/Settings/Renderer.yaml`
 
 Theme configs have are documented in the [here]().

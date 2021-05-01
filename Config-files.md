@@ -21,8 +21,14 @@ window-name: "Untitled Vulkan Game Engine Editor"
 ### Config/Settings/Renderer.yaml
 The renderer config file. The file contains:
 - vulkan: a bool to know if vulkan is enabled
+- theme: the config file path
 
 Example: 
 ```yaml
 vulkan: false
+theme: "Theme.yaml"
 ```
+### Theme configs
+A theme config is a file that specifies styling for the editor. The location for the theme file is specified in `Config/Settings/Renderer.yaml`
+
+Theme configs have are documented in the [here]().

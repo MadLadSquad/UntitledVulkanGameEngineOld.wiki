@@ -24,6 +24,8 @@ After you are done downloading the engine, run one of the autosetup scripts:
 - For msys-make: autosetupmsys.bat
 
 These scripts will set up everything automatically. After the scripts are done compile your application with whatever you want except mingw32 or msys on Windows.
+
+You are now done installing the engine. You can now to learn about [config files](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Config-files)
 ## Complex install
 ### Before we begin
 We are going to be defining the word `AppBuildDir` as the directory under the root engine directory where the executable is created. Our root directory looks like this:

@@ -25,4 +25,24 @@ After you are done downloading the engine, run one of the autosetup scripts:
 
 These scripts will set up everything automatically. After the scripts are done compile your application with whatever you want except mingw32 or msys on Windows.
 ## Complex install
-TODO
+### Before we begin
+We are going to be defining the word `AppBuildDir` as the directory under the root engine directory where the executable is created. Our root directory looks like this:
+```
+$ ls
+build/ <---- This is our AppBuildDir
+Content
+Engine/
+...
+...
+...
+```
+### Compiling glew
+Go to `AppBuildDir/../Engine/ThirdParty/ glew/auto` and run `make/mingw32-make`. After that go one directory back and run it again.
+### Creating a project
+Under `AppBuildDir/../` create a new file called `uvproj.yaml`. This is our project file, about which you can read [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Config-files).
+### Generating files
+After that go to `AppBuildDir/../UVKBuildTool/` and run `mkdir build && cd build && cmake .. -G "Unix Makefiles"` after that run `mingw32-make/make` and `./UVKBuildTool --generate`
+### Running the engine
+Go to `AppBuildDir/`, run `cmake .. -G "<Whatever project file you are using as long as it doesn't use mingw32-make/msys-make>"`
+
+After that you can compile the engine and move on to using [config files](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Config-files).

@@ -16,3 +16,14 @@ theme: "Config/Settings/Dark.yaml"
 In this section we are going to set up our colour values. Colour values are stored in a yaml sequence of 4 elements
 
 TODO
+### Fonts
+Sometimes you might want to change the font you are using. The `font` field is the location of a ttf font as a string. The `font-size` is an integer controlling the font size. Example:
+```yaml
+font: "JetBrainsMono.ttf"
+font-size: 16
+```
+### Window rounding
+The last setting is window rounding which is a float defining how rounded the edges of windows appear. For example:
+```yaml
+window-rounding: 0.5
+```

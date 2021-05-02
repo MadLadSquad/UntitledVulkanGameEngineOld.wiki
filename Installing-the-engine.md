@@ -4,7 +4,7 @@ We are going to be compiling the engine and all of it's dependencies from source
 Software that you need:
 - cmake
 - python3.7
-- gcc/clang (Linux and Mac)
+- gcc/clang (Linux, Mac and BSD)
 - mingw32/msys (Windows)
 - make (Linux, Mac and BSD)
 - mingw32-make/msys-make (Windows)

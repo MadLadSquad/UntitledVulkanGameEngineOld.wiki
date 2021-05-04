@@ -13,9 +13,29 @@ theme: "Config/Settings/Dark.yaml"
 ```
 ## Making the theme
 ### Colour values
-In this section we are going to set up our colour values. Colour values are stored in a yaml sequence of 4 elements
-
-TODO
+Colour values are stored in a yaml sequence of 4 elements. You can play around with the full example below and create your own custom theme.
+```yaml
+textCol: [1.0, 1.0, 1.0, 1.0]
+windowBg: [0.1, 0.1, 0.1, 1.0]
+header: [0.2, 0.2, 0.2, 1.0] 
+headerHovered: [0.3, 0.3, 0.3, 1.0]
+headerActive: [0.15, 0.15, 0.15, 1.0]
+button: [0.2, 0.2, 0.2, 1.0] 
+buttonHovered: [0.3, 0.3, 0.3, 1.0]
+buttonActive: [0.15, 0.15, 0.15, 1.0]
+frame: [0.2, 0.2, 0.2, 1.0]
+frameHovered: [0.3, 0.3, 0.3, 1.0]
+frameActive: [0.15, 0.15, 0.15, 1.0]
+tab: [0.15, 0.15, 0.15, 1.0]
+tabHovered: [0.4, 0.4, 0.4, 1.0]
+tabActive: [0.3, 0.3, 0.3, 1.0]
+tabUnfocused: [0.15, 0.15, 0.15, 1.0]
+tabUnfocusedActive: [0.2, 0.2, 0.2, 1.0]
+titleBg: [0.15, 0.15, 0.15, 1.0]
+titleBgCollapsed: [0.95, 0.15, 0.95, 1.0]
+titleBgActive: [0.15, 0.15, 0.15, 1.0]
+menubarBg: [0.01, 0.01, 0.01, 1.0]
+```
 ### Fonts
 Sometimes you might want to change the font you are using. The `font` field is the location of a ttf font as a string. The `font-size` is an integer controlling the font size. Example:
 ```yaml

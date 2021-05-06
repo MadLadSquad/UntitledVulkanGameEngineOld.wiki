@@ -1,7 +1,7 @@
 The engine uses different config files for things like window settings and renderer configuration
 ## Files
 ### AppDir/../uvproj.yaml
-The uvproj.yaml filebis the main project configuration file. It is used by the [UVKBuildTool]() about which you can learn about [here](). The build tool is used to generate files such as your main.cpp, StartupLevel.hpp/.cpp and the Game.hpp. It contains:
+The uvproj.yaml filebis the main project configuration file. It is used by the [UVKBuildTool](https://github.com/MadLadSquad/UVKBuildTool) about which you can learn about [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/UVKBuildTool). The build tool is used to generate files such as your main.cpp, StartupLevel.hpp/.cpp and the Game.hpp. It contains:
 - name: the name of your project and executable
 - startup-level: the location of the first level that loads when the application is opened
 - startup-level-exists: used to prevent the build tool from overriding your StartupLevel changes
@@ -45,4 +45,4 @@ theme: "Theme.yaml"
 ### Theme configs
 A theme config is a file that specifies styling for the editor. The location for the theme file is specified in `AppDir/Config/Settings/Renderer.yaml`
 
-Theme configs have are documented in the [here]().
+Theme configs have are documented in [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Themes).

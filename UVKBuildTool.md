@@ -28,3 +28,16 @@ Running `./UVKBuildTool --generate` will read your `uvproj.yaml` file and genera
 - `CMakeLists.txt`
 - if selected, `Source/StartupLevel.hpp` and `Source/StartupLevel.cpp`
 - `Source/Game.hpp`
+### All other commands
+All other commands listed below:
+```
+--actor <name>
+--pawn <name>
+--game-mode <name>
+--game-state <name>
+--player-state <name>
+--player-controller <name>
+--game-instance <name>
+--level <name>
+```
+generate a specific Gameplay class to a given location. For example, running `./UVKBuildTool --level Hello`, will create a level class with the name `Hello` under the `Source` directory

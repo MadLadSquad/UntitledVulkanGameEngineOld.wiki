@@ -49,4 +49,4 @@ After that go to `AppBuildDir/../UVKBuildTool/` and run `mkdir build && cd build
 ### Running the engine
 Go to `AppBuildDir/`, run `cmake .. -G "<Whatever project file you are using as long as it doesn't use mingw32-make/msys-make>"`
 
-After that you can compile the engine and move on to using [config files](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Config-files).
+After that you can compile the engine and move on to using [config files](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Config-files) or looking at a [guide to the editor](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Guide-To-the-Editor).

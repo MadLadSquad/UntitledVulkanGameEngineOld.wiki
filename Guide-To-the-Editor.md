@@ -1,8 +1,16 @@
 # The editor
 This is an example editor layout
 ![Editor](https://cdn.discordapp.com/attachments/785618029647364116/844800416155959296/unknown.png)
+## Editor Viewport
+At the center of the image above is the editor viewport, which you can use to edit your scene. 
 
-As you can see there are multiple useful widgets. 
+Holding the `Right Mouse Button` will allow you to look around. 
+
+To move the editor camera you need to hold the `Right Mouse Button` and press `W`, `A`, `S` or `D`. Pressing `Right Mouse Button` and scrolling will move zoom the camera in and out. 
+
+Pressing `Left CTRL` and `Q`, `W`, `E` or `R` will enable gizmos if an entity with a mesh component is selected, `Q` will hide the gizmos, `W` will show a transformation gizmo, `E` will show a rotation gizmo, `R` will show a scale gizmo. 
+
+One last thing to note is that all of these keybinds are layout independent, which means that on a different layout the physical key will be the same.
 ## Toolbar
 At the top of the window you can see a toolbar with the menus, "File", "Edit", "View" and "More".
 ### File

@@ -8,7 +8,7 @@ Holding the `Right Mouse Button` will allow you to look around.
 
 To move the editor camera you need to hold the `Right Mouse Button` and press `W`, `A`, `S` or `D`. Pressing `Right Mouse Button` and scrolling will move zoom the camera in and out. 
 
-Pressing `Left CTRL` and `Q`, `W`, `E` or `R` will enable gizmos if an entity with a mesh component is selected, `Q` will hide the gizmos, `W` will show a transformation gizmo, `E` will show a rotation gizmo, `R` will show a scale gizmo. 
+Pressing `Left CTRL` and `Q`, `W`, `E` or `R` will enable gizmos if an entity with a mesh component is selected, `Q` will hide the gizmos, `W` will show a transformation gizmo, `E` will show a rotation gizmo, `R` will show a scale gizmo. Pressing `Left CTRL` while interacting with the gizmo will make it snap to grid.
 
 One last thing to note is that all of these keybinds are layout independent, which means that on a different layout the physical key will be the same.
 ## Toolbar

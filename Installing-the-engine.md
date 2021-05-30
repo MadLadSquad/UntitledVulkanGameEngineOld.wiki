@@ -36,6 +36,7 @@ The info here applies for both complex and easy installations:
     1. All libraries like OpenAL32.lib go there
     2. When running the app by itself your app's directory is going to be `AppBuildDir/Release/`, however launching a local windows debugger chdirs us to `AppBuildDir/`
 3. GLEW has a similar problem to OpenAL. To fix it copy the glew32.dll from `AppBuildDir/../Engine/ThirdParty/vulkan` to `AppBuildDir/Release/`
+4. You might also encounter that you are linking with the msys version of GLEW, you can stop that by going to `your-msys-path/bin/` and deleting glew32.dll
 ## Complex install
 ### Before we begin
 Download the engine using `git clone https://github.com/MadLadSquad/UntitledVulkanGameEngine.git --recursive`

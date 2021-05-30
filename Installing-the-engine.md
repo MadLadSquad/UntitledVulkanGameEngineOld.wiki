@@ -4,6 +4,7 @@ We are going to be compiling the engine and all of it's dependencies from source
 Software that you need:
 - cmake
 - python3.7
+- perl
 - gcc/clang (Linux, Mac and BSD)
 - mingw32/msys (Windows)
 - make (Linux, Mac and BSD)
@@ -26,20 +27,19 @@ After you are done downloading the engine, run one of the autosetup scripts:
 These scripts will set up everything automatically. After the scripts are done compile your application with whatever you want except mingw32 or msys on Windows.
 
 You are now done installing the engine. You can now to learn about [config files](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Config-files).
+
+# Notes for the Windows users
+The info here applies for both complex and easy installations:
+
+1. Before you run the engine, you can get an error saying that OpenAL32.dll wasn't found. To fix this go to your `AppBuildDir/Engine/ThirdParty/openal/Release/` and copy the dll to `AppBuildDir/Release/`
+2. When using CMake do keep in mind that Visual Studio builds to `AppBuildDir/Release/`, which means 2 things
+    1. All libraries like OpenAL32.lib go there
+    2. When running the app by itself your app's directory is going to be `AppBuildDir/Release/`, however launching a local windows debugger chdirs us to `AppBuildDir/`
 ## Complex install
 ### Before we begin
 Download the engine using `git clone https://github.com/MadLadSquad/UntitledVulkanGameEngine.git --recursive`
 
-We are going to be defining the word `AppBuildDir` as the directory under the root engine directory where the executable is created. Our root directory looks like this:
-```
-$ ls
-build/ <---- This is our AppBuildDir
-Content
-Engine/
-...
-...
-...
-```
+We are going to be defining the word `AppBuildDir` as the directory under the root engine directory where the executable is created
 ### Compiling glew
 Go to `AppBuildDir/../Engine/ThirdParty/ glew/auto` and run `make/mingw32-make`. After that go one directory back and run it again.
 ### Creating a project

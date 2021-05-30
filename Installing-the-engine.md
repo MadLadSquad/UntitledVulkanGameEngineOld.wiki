@@ -35,6 +35,7 @@ The info here applies for both complex and easy installations:
 2. When using CMake do keep in mind that Visual Studio builds to `AppBuildDir/Release/`, which means 2 things
     1. All libraries like OpenAL32.lib go there
     2. When running the app by itself your app's directory is going to be `AppBuildDir/Release/`, however launching a local windows debugger chdirs us to `AppBuildDir/`
+3. GLEW has a similar problem to OpenAL. To fix it copy the glew32.dll from `AppBuildDir/../Engine/ThirdParty/vulkan` to `AppBuildDir/Release/`
 ## Complex install
 ### Before we begin
 Download the engine using `git clone https://github.com/MadLadSquad/UntitledVulkanGameEngine.git --recursive`

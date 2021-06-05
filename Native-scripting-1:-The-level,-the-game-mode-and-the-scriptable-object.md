@@ -22,10 +22,7 @@ To generate scriptable objects you can use the [UVKBuildTool](https://github.com
 ## Levels
 todo
 ## The Scriptable Object class
-The `ScriptableObject` class is the simplest of them all. It just contains the 3 interfaces, as well as a constructor and destructor. To create a simple game object you would first need to generate the file, after that you need to write logic in the virtual functions and after that you can call these events in your ScriptableObjectManager class for the given Level.
-
-## ScriptableObjectManager
-todo
+The `ScriptableObject` class is the simplest of them all. It just contains the 3 interfaces, as well as a constructor and destructor. To create a simple game object you would first need to generate the file, write logic in the virtual functions and have a level with an entity that corresponds to that object
 # Game Modes
 todo
 # Game States

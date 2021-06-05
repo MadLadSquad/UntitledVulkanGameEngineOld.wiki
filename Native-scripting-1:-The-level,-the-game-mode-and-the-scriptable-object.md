@@ -15,7 +15,6 @@ class Level;
 class PlayerState;
 class PlayerController;
 class Pawn;
-class ScriptableObjectManager;
 ```
 We should also note that those classes do not derive from `class ScriptableObject` since they all have different functionality and need to be different
 ### Generating ScriptableObjects

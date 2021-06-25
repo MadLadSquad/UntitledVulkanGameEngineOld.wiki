@@ -43,6 +43,6 @@ vulkan: false
 theme: "Theme.yaml"
 ```
 ### Theme configs
-A theme config is a file that specifies styling for the editor. The location for the theme file is specified in `AppDir/Config/Settings/Renderer.yaml`
+A theme config is a file that specifies styling for the editor. The location for the theme file is specified in `build/Config/Settings/Renderer.yaml`
 
 Theme configs have are documented in [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Themes).

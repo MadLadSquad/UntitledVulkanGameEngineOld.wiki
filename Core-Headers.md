@@ -31,3 +31,10 @@ Stores definitions
 
 #define ENABLE_FAST_IO(x) std::ios_base::sync_with_stdio(!x)
 ```
+## Utility.hpp
+Stores Utility functions such as
+- toLower
+- toUpper
+- sanitizeFilepath
+### sanitizeFilepath
+It converts Windows style paths to Unix style paths

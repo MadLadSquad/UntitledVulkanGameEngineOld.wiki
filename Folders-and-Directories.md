@@ -9,3 +9,7 @@ In the Content folder you should store various game assets. There is already an 
 This is the directory where engine code is stored. DO NOT touch if you are not an engine developer
 ## root/Source
 This is the directory where you would store your game's scripts
+## root/Generated
+Stores generated files including the entry point, actor list and build def files
+## root/Exported
+Stores the binary you exported for production

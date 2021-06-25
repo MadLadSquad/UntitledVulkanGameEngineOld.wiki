@@ -1,6 +1,6 @@
 The engine uses different config files for things like window settings and renderer configuration
 ## Files
-### AppDir/../uvproj.yaml
+### uvproj.yaml
 The uvproj.yaml file is the main project configuration file. It is used by the [UVKBuildTool](https://github.com/MadLadSquad/UVKBuildTool) about which you can learn about [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/UVKBuildTool). The build tool is used to generate files such as your main.cpp, StartupLevel.hpp/.cpp and the Game.hpp. It contains:
 - name: the name of your project and executable
 - startup-level: the location of the first level that loads when the application is opened
@@ -16,7 +16,7 @@ startup-level-exists: true
 version: 1.0.0
 engine-version: 1.0.0
 ```
-### AppDir/Config/Settings/Window.yaml
+### build/Config/Settings/Window.yaml
 The window config contains information about the user's window. The file contains:
 - image: location for the window icon
 - width: width of the window as an integer of pixels
@@ -32,7 +32,7 @@ height: 768
 fullscreen: false
 window-name: "Untitled Vulkan Game Engine Editor"
 ```
-### AppDir/Config/Settings/Renderer.yaml
+### build/Config/Settings/Renderer.yaml
 The renderer config file. The file contains:
 - vulkan: a bool to know if vulkan is enabled
 - theme: the config file path

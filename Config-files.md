@@ -16,7 +16,7 @@ startup-level-exists: true
 version: 1.0.0
 engine-version: 1.0.0
 ```
-### build/Config/Settings/Window.yaml
+### Config/Settings/Window.yaml
 The window config contains information about the user's window. The file contains:
 - image: location for the window icon
 - width: width of the window as an integer of pixels
@@ -32,7 +32,7 @@ height: 768
 fullscreen: false
 window-name: "Untitled Vulkan Game Engine Editor"
 ```
-### build/Config/Settings/Renderer.yaml
+### Config/Settings/Renderer.yaml
 The renderer config file. The file contains:
 - vulkan: a bool to know if vulkan is enabled
 - theme: the config file path

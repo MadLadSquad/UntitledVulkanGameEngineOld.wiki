@@ -47,7 +47,7 @@ Go to `AppBuildDir/../Engine/ThirdParty/ glew/auto` and run `make/mingw32-make`.
 ### Creating a project
 Under `AppBuildDir/../` create a new file called `uvproj.yaml`. This is our project file, about which you can read [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Config-files).
 ### Generating files
-After that go to `AppBuildDir/../UVKBuildTool/` and run `mkdir build && cd build && cmake .. -G "Unix Makefiles"` after that run `mingw32-make/make` and `./UVKBuildTool --generate`
+After that go to `AppBuildDir/../UVKBuildTool/` and run `mkdir build && cd build && cmake .. -G "Unix Makefiles"` after that run `mingw32-make/make` and `./UVKBuildTool --generate`. After that go to `AppBuildDir/../UVKShaderCompiler/`, make a build directory, enter it and compile the UVKShaderCompiler
 ### Running the engine
 Go to `AppBuildDir/`, run `cmake .. -G "<Whatever project file you are using as long as it doesn't use mingw32-make/msys-make>"`
 

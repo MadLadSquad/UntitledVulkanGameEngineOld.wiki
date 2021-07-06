@@ -46,3 +46,9 @@ theme: "Theme.yaml"
 A theme config is a file that specifies styling for the editor. The location for the theme file is specified in `build/Config/Settings/Renderer.yaml`
 
 Theme configs have are documented in [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Themes).
+### Key configs
+Key configs are files that store information related to Input Actions. There are 2 of those files:
+- Config/Engine/EditorKeybinds.yaml
+- Config/Engine/GameKeybinds.yaml
+
+These keybinds can be modified using the editor or by hand in the config file

@@ -12,6 +12,7 @@ vulkan: false
 theme: "Config/Settings/Dark.yaml"
 ```
 ## Making the theme
+Themes can be made by modifying the config file by hand or by using the editor theme designer
 ### Colour values
 Colour values are stored in a yaml sequence of 4 elements. You can play around with the full example below and create your own custom theme.
 ```yaml

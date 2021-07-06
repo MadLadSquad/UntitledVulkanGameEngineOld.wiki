@@ -1,7 +1,9 @@
 ## Core.hpp
 It includes all header you will ever need
-## Registry.hpp
-Storec the ECS functionality. We have an entire article talking about the ECS
+## ECS.hpp
+Stores the ECS functionality. We have an entire article talking about the ECS
+## Actor.hpp
+Stores actor functionality which is related to the ECS
 ## Types.hpp
 Stores engine types such as
 - String - const char*

@@ -1,4 +1,14 @@
 # Welcome to the Untitled Vulkan Game Engine wiki!
-Here you will find learning material on how to use the engine, rundowns and tutorials on specific features, reference and frequently asked questions
-## Let's begin our journey
-On the right of your screen, there is a navigation panel where you can find different tutorials. Click on one of them to start learning!
+Documentation on all engine features can be found here!
+## Guide
+### Prefixes
+- The `[E]` prefix means that the given page is meant for engine developers
+- The `[U]` prefix means that the given page is meant for regular gameplay programmers
+- The `[R]` prefix means that the given page is a reference
+- The `[A]` prefix means that the given page documents an alpha feature
+- The `[B]` prefix means that the given page documents a beta feature
+- The `[F]` prefix means that the given page documents a feature that is finished
+
+These prefixes can be added together, for example `[EU]` will be an article for both Engine and Users
+### Tags
+Coming Soon:tm:

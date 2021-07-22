@@ -1,5 +1,7 @@
 # Welcome to the Untitled Vulkan Game Engine wiki!
 Documentation on all engine features can be found here!
+## What we expect and what to expect
+
 ## Guide
 ### Prefixes
 - The `[E]` prefix means that the given page is meant for engine developers

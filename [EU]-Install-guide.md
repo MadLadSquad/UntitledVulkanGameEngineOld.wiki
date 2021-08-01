@@ -26,7 +26,13 @@ Go into the build directory and run
 
 You may also need to include an argument explicitly specifying that you are using Visual Studio
 
-Open the project in Visual Studio, open the SolutionExplorer, right click on the project with your project's name, click set as startup project, set your build as 64bit Release. After that you are going to need to add `--editor` to the run arguments. When you are done you can run the application and the editor will come up.
+- Open the project in Visual Studio
+- Open the SolutionExplorer
+- Right click on the project with your project's name 
+- Click set as startup project
+- Set your build as 64bit Release
+- Add `--editor` to the run arguments
+- Run the application and the editor will come up.
 #### Troubleshooting
 Coming soon™️
 ### Linux
@@ -38,20 +44,22 @@ if the compilation or generation fails due to a missing library install it troug
 #### Troubleshooting
 Coming soon™️
 ## Complex install
-Go to `Engine/ThirdParty/glew/auto` and  compile it then go one directory up and compile it
-
-Go to the root directory and create a file with the name `uvproj.yaml` and populate it. Example
+- Go to `Engine/ThirdParty/glew/auto`
+- Run make
+- Go one directory up and run make again
+- Go to the root project directory and create a file with the name `uvproj.yaml` and populate it. Example
 ```yaml
 name: Game
 startup-level: "lvl.yaml"
 version: 1.0.0
 engine-version: 1.0.0
 ```
-
-Go to `UVKBuildTool/` make a `build` directory, enter it, run cmake and compile it
-
-Run the program with the `--install` argument
-
-Go to the root directory, make a `build` directory and compile the application
+- Go to `UVKBuildTool/` 
+- Create a `build` directory
+- Enter it
+- Run cmake and compile it
+- Run the BuildTool with the `--install` argument
+- Go to the root priject directory
+- Create a `build` directory and compile the application
 
 Troubleshooting and all other platform based steps are listed above

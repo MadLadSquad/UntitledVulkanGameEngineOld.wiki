@@ -17,7 +17,7 @@ On Ubuntu and maybe countless other binary distros you are going to need some ad
 ```sh
 sudo apt-get install x11-xserver-utils libgl1-mesa-dev libxrandr-dev libxinerama-dev libxcursor-dev libxi-dev gcc make g++ libxmu-dev libxi-dev libgl-dev libglu1-mesa-dev libvulkan1 mesa-vulkan-drivers vulkan-utils libvulkan-dev libasound2-dev libflac-dev libogg-dev libtool libvorbis-dev libopus-dev libsndfile1-dev libglew-dev
 ```
-## Automated install
+## Install
 1. Windows specific
    - On Windows you are going to need to add the location of the Microsoft Project Builder(MSBuild.exe) to the path
    - Example path is 
@@ -34,6 +34,4 @@ sudo apt-get install x11-xserver-utils libgl1-mesa-dev libxrandr-dev libxinerama
 7. Wait
 8. If there is an error read through the error log and to [Troubleshooting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Install-guide/_edit#troubleshooting)
 ## Troubleshooting
-Coming soon!
-## Manual install
 Coming soon!

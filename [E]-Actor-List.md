@@ -6,11 +6,12 @@ The `Actor List` is needed to allow for gameplay programmers to have a better us
 - Time needs to be dedicated to learning the library's API
 - Time needs to be dedicated to export functions and interfaces to the API
 
-With that out of the way, we can now move to why the `ActorList` exists. It's reason for existing is to instantiate all unique `Scriptable Objects` created by the gameplay programmers, add them to a set and then add the given instance to the event pools for every many matching `Actor` in the scene. 
+With that out of the way, we can now move to why the `ActorList` exists. It's reason for existing is to instantiate all unique `Scriptable Objects` created by the gameplay programmers, add them to a set and then add the given instance to the event pools for every 
+matching `Actor` in the scene. 
 
 Since we are using C++ the engine cannot automatically instantiate every `Scriptable Object` derived class. Which leads to us needing to find a way to go around this problem, and the most performant way is to make the `ActorList`
 ## How does it work
-We know that the gameplay programmers won't create their `Scriptable Object` from scratch but will use the `UVKBuildTool CLI or GUI`. With that knowledge we do the following
+We know that the gameplay programmers won't create their `Scriptable Object` from scratch but will use the `UVKBuildTool CLI` or `GUI`. With that knowledge we do the following
 1. The `BuildTool` is executed and we generate the regular `.hpp` and `.cpp` files.
 2. The `ActorList` is read and preprocessed
 3. An include statement is added to the bottom of the include chain
@@ -20,3 +21,5 @@ We know that the gameplay programmers won't create their `Scriptable Object` fro
 8. The file stream is closed and the `BuildTool` returns
 
 At this point all that is left is for the user to do is recompile the engine. Because the `BuildTool` updated that macro the code generated in `ActorManager.cpp` is updated to add the newly generated `Scriptable Object` to the set which results in the events being called at the appropriate places
+## Performance
+This method is way more performant than any other since it only really gets hindered by the heap allocations(we can't control that since we need to store derivatives of `Scriptable Object` which can only be done by using pointers)

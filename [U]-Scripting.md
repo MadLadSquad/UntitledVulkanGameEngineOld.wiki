@@ -1,12 +1,12 @@
 Use this as a roadmap for learning scripting
 1. [Levels](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Levels)
-2. [Game Mode]()
-3. [Game Instance]()
-4. [Pawns]()
-5. [Scriptable Objects]()
-6. [Player state]()
-7. [Game state]()
-8. [Player controller]()
+2. [Game Mode](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Game-mode)
+3. [Game Instance](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Game-Instance)
+4. [Pawns](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Pawns)
+5. [Player controller](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Player-controller)
+6. [Scriptable Objects](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Scriptable-Objects)
+7. [Player state](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Player-state)
+8. [Game state](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Game-State)
 ## Theory
 But before heading into creating your first level you need to learn some theory about the event system.
 

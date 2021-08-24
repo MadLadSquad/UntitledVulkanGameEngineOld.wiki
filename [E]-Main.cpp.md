@@ -59,4 +59,4 @@ The last 2 lines listed below
     UVK::UVKGlobal::openLevelInternal("tst");
     UVK::Renderer(UVK::global.currentLevel, bUsesEditor);
 ```
-open the level listed in your `uvproj.yaml` file and start an instance of the renderer class
+open the level listed in your `uvproj.yaml` (note that the openLevelInternal function is called since the level subsystem isn't started yet) file and start an instance of the renderer class

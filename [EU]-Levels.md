@@ -41,6 +41,11 @@ To change the name(not to be confused with the filename) of the level call the
 static std::string& getLevelName();
 ```
 function. It returns a reference to a standard string containing the name
+## Casting
+You can use the cast function to convert a generic `Level` pointer into it's original type like this
+```cpp
+auto* originalLevel = Level::cast<YourOriginalLevelType>(aPointerToAGenericLevel);
+```
 ## Additional information for engine developers
 The function for opening levels is kind of complicated so here comes an explanation:
 

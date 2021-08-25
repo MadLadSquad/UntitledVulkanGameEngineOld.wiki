@@ -20,8 +20,6 @@ You can go to `UVKBuildTool/build/` and run `--help` to see all of the available
 Regenerates all the needed generated files
 ### --install
 Same as `--generate` but will also create the game instance and StartupLevel
-### --help
-Shows the help message
 ### --actor
 The `--actor` argument requires a name for the class and either `--add` or `--remove` arguments
 ### Everything else

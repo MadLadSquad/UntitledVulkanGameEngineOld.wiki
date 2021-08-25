@@ -10,9 +10,9 @@ gameMode = GameMode::makeGameMode<GM>();
 ## Usage
 To use the game mode's events in you level call the `void beginAutohandle()`, `void tickAutohandle(float deltaTime)` and `void endAutohandle()` in their respective functions `void beginPlay()`, `void tick(float deltaTime)`, `void endPlay()`. This will call all of the game mode's events when one of those events is triggered
 ## Classes
-
+The game mode owns pointers to a `GameState`, `PlayerState`, `Pawn` and a `PlayerController`. The same autohandle events apply here to call the events of all these classes
 ## Casting
-You can use the standard cast function to cast a pointer to a game mode to it's original type like this
+You can use the standard `cast` function to cast a pointer to a game mode to it's original type like this
 ```cpp
 gameMode = GameMode::makeGameMode<GM>();
 auto* a = GameMode::cast<GM>(gameMode);

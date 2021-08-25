@@ -4,11 +4,9 @@
 3. Call the standard `make` function
 4. You have a newly created game state
 ## Usage
-The game state contains some features used for tracking the state of the game:
-- An array of pawns in the current level and their state
-- An array of active pawns in the current level
-- An array of active player controllers in the current level
-
-TODO
+The Game State class is in the exactly the same position as the Player State class. Semantically you should use the Game State to track any state changes for the game like
+- A new area can be accessed
+- A door is opened
+- The timelimit for the mission ran out
 ## Casting
 Use the standard casting function for casting between a generic pointer to it's base pointer type

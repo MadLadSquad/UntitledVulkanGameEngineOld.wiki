@@ -9,6 +9,8 @@ The level contains a pointer to a `Game Mode` class, which contains all other ga
 #### Opening and closing files
 The level class also handles saving and loading level files. 
 
+***
+
 To open a new level call the
 ```cpp
 template<typename T>
@@ -16,13 +18,23 @@ static void open(String location)
 ```
 function. As a template parameter put the type of the level you want to open, as your function parameter put the location to your level starting from the `Content/` folder (don't list an extension)
 
+***
+
 To save a level call the
 ```cpp
 static void save(String location);
 ```
 function with the location starting from the `Content/` folder (don't list an extension)
 #### Other functions
-The level class also has functions to control it's settings
+The level class offers `get` functions to shorten navigation between the class hierarchy
+```cpp
+static PlayerController* getPlayerController(Level* lvl);
+static Pawn* getPawn(Level* lvl);
+static GameState* getGameState(Level* lvl);
+static PlayerState* getPlayerState(Level* lvl);
+```
+
+***
 
 To change the ambient colour and intensity call the
 ```cpp
@@ -30,11 +42,15 @@ static FVector4& getAmbientLighting()
 ```
 function. The return value is a 4 argument vector with the `x`, `y` and `z` values corresponding to `r`, `g` and `b`. The fourth value(w) is the intensity of the lighting
 
+***
+
 To change the background colour call the
 ```cpp
 static FVector4& getSceneColour();
 ```
-functions. The return value is a reference to a 4 value vector with `x`, `y`, `z` and `w` corresponding to `r`, `g`, `b` and `a`
+function. The return value is a reference to a 4 value vector with `x`, `y`, `z` and `w` corresponding to `r`, `g`, `b` and `a`
+
+***
 
 To change the name(not to be confused with the filename) of the level call the 
 ```cpp

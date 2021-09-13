@@ -2,6 +2,12 @@
 The game instance class is created on the installation of the project. It functions as a persistent class to manage global application states. For example you might use the game instance to store player names, playtime, load and unload player save files and more
 
 The game instance is the first class to be created after the engine is started up. Unlike other gameplay classes it has no tick event since other classes should read and write to the data contained in the game instance
+## Events
+As said previously the game instance contains 2 out of the 3 universal events
+1. begin
+2. end
+
+But it also contains a third event used for editor modules called `onEventInitEditorModules`. Here you can call any function to activate an editor module. More documentation on editor modules can be found [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BBEU%5D-Editor-Modules)
 ## Functions
 #### Exit
 Closes the application

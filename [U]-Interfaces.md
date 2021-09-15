@@ -65,11 +65,11 @@ The ECS interface manages the whole pool of actors. It can be accessed through t
 #### clear
 Removes all `actors` from the pool
 #### each
-The `each` function takes a `function pointer` of type that takes an Actor as an argument and returns void. The ECS will go through every `actor` in the `pool` and will execute the function for it
+The `each` function takes a `function pointer` of type that takes an Actor pointer as an argument and returns void. The ECS will go through every `actor` in the `pool` and will execute the function for it
 #### data
 Returns a native reference to the `pool`
-#### view
-Creates a `view` with the template parameter being the type of the component the entity owns. It returns it and then the user can use the view to iterate all `actors` with the given component
+#### forEveryComponent
+Given a template type and a function argument. The function iterates all entities with the given component and calls the function to every one of them
 ## Editor modules interface
 Controls editor modules
 #### addDetailsPanelModule

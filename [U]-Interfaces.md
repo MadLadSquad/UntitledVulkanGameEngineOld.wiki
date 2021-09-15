@@ -70,3 +70,13 @@ The `each` function takes a `function pointer` of type that takes an Actor as an
 Returns a native reference to the `pool`
 #### view
 Creates a `view` with the template parameter being the type of the component the entity owns. It returns it and then the user can use the view to iterate all `actors` with the given component
+## Editor modules interface
+Controls editor modules
+#### addDetailsPanelModule
+Adds a details panel module given a function pointer/lambda that returns `void` and takes an `Actor` pointer
+#### addToolsModule
+Adds a module to the tools window givent a function pointer/lambda that returns `void` and takes a `CurrentToolType` enum const reference
+#### addIndependentModule
+Adds an independent module from an independent module creation information struct
+#### addTopBar
+Adds a module to the top bar given a function pointer/lambda

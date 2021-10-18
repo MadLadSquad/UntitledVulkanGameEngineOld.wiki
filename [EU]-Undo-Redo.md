@@ -1,24 +1,44 @@
-Undo and Redo in the engine are implemented using the `Transaction` system. This system is used by all of the Editor systems in order to track changes and accordingly go back and forwards in time. 
+> Warning: This is an Editor only feature
+
+Undo and Redo operations in the engine are implemented using the `Transaction` system. This system is used by all of the Editor systems in order to track changes and accordingly go back and forwards in time. 
 
 Transactions operate by having a simple interface to add a `Transaction`, a Transaction is a simple data type with all of the data needed for doing Undo/Redo operations. Base `Transaction` struct below:
 ```cpp
 struct Transaction
 {
-    std::function<void(void)> undofunc;
-    std::function<void(void)> redofunc;
+    std::function<void(TransactionPayload&)> undofunc;
+    std::function<void(TransactionPayload&)> redofunc;
+    TransactionPayload transactionPayload;
 };
 ```
-Those 2 function pointers correspond to their respective actions. Once this struct is passed to the `StateTracker`, it will manage the passed struct accordingly
+The `TransactionPayload` is used to store and access data. It contains a variety of structs and types.
+```cpp
+struct TransactionPayload
+{
+    Actor affectedEntity;
+    CoreComponent coreComponent;
+    CoreComponent deltaCoreComponent;
+    MeshComponent meshComponent;
+    MeshComponentRaw meshComponentRaw;
+    bool bHasComponents[2];
+    bool* bChanged;
+    volatile bool* vbChanged;
+    std_filesystem::path* path;
+};
+```
+The whole struct can be left empty if you don't need any of the data.
+
+The 2 function pointers correspond to their respective actions. Once this struct is passed to the `StateTracker`, it will manage the passed struct accordingly
 
 To add a transaction first create a struct with the type `Transaction`, fill the values in it like this
 ```cpp
     Transaction transaction =
     {
-        .undofunc = []()
+        .undofunc = [](TransactionPayload&)
         {
             logger.consoleLog("Undo", UVK_LOG_TYPE_WARNING);
         },
-        .redofunc = []()
+        .redofunc = [](TransactionPayload&)
         {
             logger.consoleLog("Redo", UVK_LOG_TYPE_WARNING);
         }

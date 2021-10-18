@@ -16,22 +16,22 @@ These modules are rendered using function pointers/lambdas containing calls to d
 ## Rendering
 Details panel module creation
 ```cpp
-EditorModules::addDetailsPanelModule([](Actor* actor){ ImGui::Text("Hello, World!"); });
+EditorModules::addDetailsPanelModule([](Actor*, bool&){ ImGui::Text("Hello, World!"); });
 ```
 Tools module creation
 ```cpp
-EditorModules::addToolsModule([](const UVK::CurrentToolType& currentToolType){ ImGui::Text("Hello, World!"); });
+EditorModules::addToolsModule([](const UVK::CurrentToolType&, bool&){ ImGui::Text("Hello, World!"); });
 ```
 Top bar module creation
 ```cpp
-EditorModules::addTopBar([](){ ImGui::Text("Hello, World!"); });
+EditorModules::addTopBar([](bool&){ ImGui::Text("Hello, World!"); });
 ```
 Independent module creation
 ```cpp
 IndependentModuleData data =
 {
     .bEnabled = true,
-    .func = [](const char* name, bool& bShow)
+    .func = [](const char* name, bool& bShow, bool&)
     {
         ImGui::Begin(name, &bShow);
         ImGui::Text("Hello, World!");
@@ -60,3 +60,10 @@ The engine comes with 2 additional dear imgui libraries
 - ImPlot - a library to display statistics using imgui
 
 You can learn those 2 libraries and use them in your widgets to display statistics or to have different types of controls
+## The last argument
+You might be wondering, what the last `bool&` argument does. This argument is tied to the `Transactions` and `Undo/Redo` API. When having input widgets in dear imgui such as `ImGui::InputText`, they have their own `Undo/Redo` system. Instead of disabling their `Undo/Redo` system and implementing our own, we decided to use their `Undo/Redo` system and disable ours when interacting with input widgets. This can be done with this bool. Here is a sample of what is recommended:
+```cpp
+if (ImGui::InputText(("##Rename" + a.path().string()).c_str(), &renameText) || ImGui::IsItemFocused())
+    bReturn = true;
+```
+This is extracted from `Filesystem.cpp`, line 218-219. As you can see, we check if the input function returns true or if the widget is focused. If the check returns true then we can enable our `bool` named `bReturn` and disable interactions with the engine's `Undo/Redo` API

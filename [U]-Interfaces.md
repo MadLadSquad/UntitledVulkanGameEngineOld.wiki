@@ -70,13 +70,3 @@ The `each` function takes a `function pointer` of type that takes an Actor point
 Returns a native reference to the `pool`
 #### forEveryComponent
 Given a template type and a function argument. The function iterates all entities with the given component and calls the function to every one of them
-## Editor modules interface
-Controls editor modules
-#### addDetailsPanelModule
-Adds a details panel module given a function pointer/lambda that returns `void` and takes an `Actor` pointer
-#### addToolsModule
-Adds a module to the tools window givent a function pointer/lambda that returns `void` and takes a `CurrentToolType` enum const reference
-#### addIndependentModule
-Adds an independent module from an independent module creation information struct
-#### addTopBar
-Adds a module to the top bar given a function pointer/lambda

@@ -54,19 +54,3 @@ The `FVector2 getCurrentMousePosition()` function returns the current frame's mo
 The `FVector2 getLastMousePosition()` function returns the last frame's mouse position
 #### getScroll
 Returns an `FVector2` containing the scroll velocity of the user. Can be either vertical or horizontal scroll which is why it returns an `FVector2`
-## UI
-The UI interface controls the application's UI functionality. It is accessed by the `UVK::UI` class
-#### addEvent
-The `addEvent` function takes a `function pointer` to an `event function` which will then be executed by the `UI events manager`. This function is not implemented yet since the UI is still in beta
-#### addEventImGui
-The `addEventImGui` function takes a `function pointer` to an `event function` which will then be executed by the `UI events manager`. This is the only function that is implemented but it has to use raw `Dear ImGui` calls
-## ECS
-The ECS interface manages the whole pool of actors. It can be accessed through the `UVK::ECS` class
-#### clear
-Removes all `actors` from the pool
-#### each
-The `each` function takes a `function pointer` of type that takes an Actor pointer as an argument and returns void. The ECS will go through every `actor` in the `pool` and will execute the function for it
-#### data
-Returns a native reference to the `pool`
-#### forEveryComponent
-Given a template type and a function argument. The function iterates all entities with the given component and calls the function to every one of them

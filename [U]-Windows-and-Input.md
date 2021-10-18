@@ -1,17 +1,3 @@
-## Settings
-The settings interface can be accessed by calling any of the `static` functions in the `UVK::SettingsManager` class. It contains a collection of functions to modify and save settings
-#### saveSettings
-The `void saveSettings` function saves all of the settings available to be saved
-#### saveRendererSettings
-The `void saveRendererSettings` function savse the engine's rendering settings. They are saved to the `Config/Settings/Renderer.yaml` file
-#### saveEditorKeybinds
-The `void saveEditorKeybinds` function saves the editor's keybindings. The keybindings are saved to `Config/Engine/EditorKeybinds.yaml`
-#### saveKeybindSettings
-The `void saveKeybindSettings` function saves the game's keybindings. The keybindings are saved to `Config/Engine/GameKeybinds.yaml`
-#### saveWindowSettings
-The `void saveWindowSettings` function save the game's window config. The settings are saved to `Config/Settings/Window.yaml`
-#### saveWindowAndKeybindSettings
-The `void saveWindowAndKeybindSettings` function saves all of the settings controlled by the window, including the window config, the game keybindings and the editor keybinding
 ## Window
 The window interface gives the programmer access to all functions related to updating the state of the window. Functions are accessed through the `UVK::Window` class
 #### windowSize

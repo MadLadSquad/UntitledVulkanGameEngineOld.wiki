@@ -10,7 +10,7 @@ window-name: Untitled Vulkan Game Engine Editor
 If the field `fullscreen` is set to `true`, the `width` and `height` fields have to match 
 ## Renderer
 The renderer config file is stored under the `Config/Setting/Renderer.yaml` file. Here is an example
-```cpp
+```yaml
 vulkan: false
 theme: theme
 v-sync: false

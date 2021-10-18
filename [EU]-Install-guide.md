@@ -27,7 +27,7 @@ sudo apt-get install x11-xserver-utils libgl1-mesa-dev libxrandr-dev libxinerama
 2. Clone the engine using `git`: `git clone https://github.com/MadLadSquad/UntitledVulkanGameEngine.git --recursive`
 3. Rename the folder containing the engine to your project's name
 4. Enter the folder where you cloned
-5. Run `autosetup.sh`
+5. Run `autosetup.sh`, if the build fails try to fix the error and run the `clean.sh` script, then run `autosetup.sh` again
    - On Windows use the `Git Bash` since is a Unix shell emulator
    - On Linux just run it with the terminal
 6. Enter your project's name

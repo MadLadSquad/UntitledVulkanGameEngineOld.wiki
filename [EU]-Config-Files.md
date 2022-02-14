@@ -28,3 +28,5 @@ filesystem-max-preview-files: 64
 5. The remaining filesystem settings manage the looks of the filesystem
 ## Themes
 For themes look [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Themes)
+# Project file
+For the project file(uvproj.yaml) look [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-The-project-file(uvproj.yaml))

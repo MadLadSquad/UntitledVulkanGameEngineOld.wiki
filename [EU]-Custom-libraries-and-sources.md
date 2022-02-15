@@ -31,17 +31,15 @@ additional-link-libraries:
   msvc:
     - target: test
       engine: false
-      app: false
       wrapper: true
       modded-wrapper: true
   unix:
     - target: test
       engine: false
-      app: false
       wrapper: true
       modded-wrapper: true
 ```
-Here, under every compiler, a target with a name is defined, the name of the target should be the name of the library you're trying to link with. The remaining options are the targets to link the library to
+Here, under every compiler, a target with a name is defined, the name of the target should be the name of the library you're trying to link with. The remaining options are the targets to link the library to. The `engine` tag also includes the game because they are 1 library
 ### Source and header libraries
 Here is an example:
 ```yaml
@@ -77,6 +75,7 @@ syntactically they work in the exact same way, the only difference is that the h
 engine:
 wrapper:
 modded-wrapper:
-app:
 ```
 under each target, we define 2 types, `glob` and `individual`, the `glob` type can take a string with a wildcard, while the individual cannot, these files are then evaluated and added to a source, which gets compiled into its respective target
+
+The `engine` tag is used for both the game and the engine since they are compiled together

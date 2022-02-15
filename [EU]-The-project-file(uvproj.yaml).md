@@ -13,18 +13,15 @@ additional-link-libraries:
   msvc:
     - target: test
       engine: false
-      app: false
       wrapper: true
       modded-wrapper: true
     - target: test2
       engine: false
-      app: false
       wrapper: true
       modded-wrapper: true
   unix:
     - target: test
       engine: false
-      app: false
       wrapper: true
       modded-wrapper: true
 additional-source-libraries:

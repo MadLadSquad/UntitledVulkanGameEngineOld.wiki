@@ -20,7 +20,8 @@ v-sync-immediate: true
 2. The `v-sync` field enables/disables v-sync
 3. The `v-sync-immediate` field changes the vulkan presentation mode to FIFO Relaxed
 ## Editor
-The editor config file is stored under `Config/Settings/Editor.yaml`, here is an example file:```yaml
+The editor config file is stored under `Config/Settings/Editor.yaml`, here is an example file:
+```yaml
 max-saved-transactions: 1000
 editor-layout-location: mylayout
 filesystem-file-padding: 20.0

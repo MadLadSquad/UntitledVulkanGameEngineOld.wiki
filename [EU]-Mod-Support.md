@@ -9,14 +9,8 @@ As you can see in the image, we use a mediator library to combine multiple mods 
 3. Any clashes or event timing problems can be resolved withing the mediator library
 4. The shell executable provides new security features
 # Enabling mod support
-To enable mod support add the last line to your `uvproj.yaml` file or enable it trough the GUI interface in the editor
-```yaml
-name: "Game"
-startup-level: "lvl"
-version: 1.0.0
-engine-version: 1.0.0
-mods: true
-```
+Mods are enabled by default, 3 binaries will be compiled, your engine and game's code will be compiled into the `UntitledVulkanGameEngine` library, then 2 executables will be produced, one will be called by the name specified in the `uvproj.yaml` file and the other will be the same but with `Modded` appended to the end of the filename.
+
 This is needed because when packaging your game, there needs to be more work done to add the mod functionality. For security reasons, we have decided to implement a system where one executable is compiled with linking to the mediator and one isn't. This is because some games, might have multiplayer connectivity and having a modding system like this can enable hackers to more easily inject cheats. By doing it this way we have a safe game, that doesn't load mods and a modded version that does. 
 
 And because our shell executable can also be modified, we have enabled a macro called `UVK_COMPILING_WITH_MODS`, and when checking up with the state of the macro you can disable or enable specific features. For example, you can force the unmodded client to connect to the game's servers and fetch a public key to validate the engine libraries, enable/disable anticheat, make it so that the matchmaking finds only servers without anticheat and much more.

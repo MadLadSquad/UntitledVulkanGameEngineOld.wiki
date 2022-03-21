@@ -7,7 +7,7 @@ You can create a theme file either by using the editor or by doing it by hand
 4. Manipulate the settings
 5. Optionally: Select a font from `Content/`
 6. Once you are ready to save choose the name of the file
-7. The file will be saved under `Config/Settings/`
+7. The file will be saved under your project's directory's `Config/Settings/`
 8. Open `Config/Settings/Renderer.yaml` and type in the name of the config file(excluding file extension)
 9. Load up the editor again
 ### By hand
@@ -39,7 +39,7 @@ font: "jb.ttf"
 font-size: 13
 window-rounding: 1.0
 ```
-3. Optionally: Add a font from the `Content/` folder
+3. Optionally: Add a font from your project's `Content/` folder
 4. Always have all the fields because not having some may crash the program
 5. Open `Config/Settings/Renderer.yaml` and type in the name of the config file(excluding file extension)
 6. Reload the editor

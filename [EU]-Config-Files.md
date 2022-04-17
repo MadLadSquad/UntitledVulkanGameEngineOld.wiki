@@ -15,10 +15,16 @@ vulkan: false
 theme: theme
 v-sync: false
 v-sync-immediate: true
+msaa-samples: 32
+sample-rate-shading: true
+sample-rate-shading-mult: 0.5
 ```
 1. The `theme` field determines the theme file location counted from `Config/Settings/`
 2. The `v-sync` field enables/disables v-sync
 3. The `v-sync-immediate` field changes the vulkan presentation mode to FIFO Relaxed
+4. The `msaa-samples` field sets the MSAA samples, values can be between 0 and 64, any value above 64 is clamped to 64. When this is enabled the engine automatically checks if the hardware supports it and if it doesn't it sets it to the highest point below the unsupported range
+5. The `sample-rate-shading` field is a boolean that enables sample rate shading, which applies MSAA to shaders
+6. The `sample-rate-shading-mult` field controls the sample rate shading multiplies which is set between 0 and 1, values are clamped accordingly. The close the multiplies to 1 the better quality the picture but with worse performance.
 ## Editor
 The editor config file is stored under `Config/Settings/Editor.yaml`, here is an example file:
 ```yaml

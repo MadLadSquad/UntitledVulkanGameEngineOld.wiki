@@ -10,7 +10,7 @@ strings:
 The `origin-locale` field specifies the initial and default locales. These locales are formatted in the standard `lang_COUNTRY` code. A full list of the available locales can be seen [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/blob/master/Engine/Core/Locale/LocaleConstants.hpp)
 The `strings` field is a sequence of strings in the origin locale. These strings will then be used as identifiers for translating.
 ## Creating translations
-To create a translation create a new file with its name bein one of the languages in our list of supported locales e.g. `bg_BG.yaml` and fill it with date like this:
+To create a translation create a new file with its name bein one of the languages in our list of supported locales e.g. `bg_BG.yaml` and fill it with data like this:
 ```cpp
 strings:
   - string: "The quick brown fox jumps over the lazy dog"

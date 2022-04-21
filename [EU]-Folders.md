@@ -33,16 +33,17 @@ These are the folders in any project.
 ## Config
 The `Config` folder initially gets created as a copy of template for it. It contains various config files your project can use!
 
-The folder contains 2 subdirectories, `Engine` and `Settings`, under `Settings` you can find different personalization settings like
+The folder contains 3 subdirectories, `Engine`, `Settings` and `Translations`, under `Settings` you can find different personalization settings like
 1. `Editor.yaml`
 1. `Renderer.yaml`
 1. `Window.yaml`
 1. `<insert theme>.uvktheme`
-while the `Engine` folder contains settings for your project and engine like:
+the `Engine` folder contains settings for your project and engine like:
 1. `DefaultLayout.ini`
 1. `EditorKeybinds.yaml`
 1. `FallbackLayout.ini`
 1. `GameKeybinds.yaml`
+The `Translations` folder contains all configs related to translations and localisation
 ## Content
 The `Content` folder, like the `Config` folder is created using the templates in the engine directory. By default it only contains one directory called `Engine`, it contains all resources the engine needs for the renderer, editor, etc. It is mean to store any non-code content you have for your project and because of that it is the directory the filemanager in the editor has open.
 ## Engine

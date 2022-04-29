@@ -12,12 +12,16 @@ Since the `UVKShaderCompiler` provides a CLI interface, you can use it for manua
 1. `--compile <directory to project>` - for compiling the cache
 # Shader formats
 The shader compiler can get the following shader formats as input:
-1. GLSL
-   1. `.frag` - fragment shader
-   1. `.vert` - vertex shader
-   1. `.comp` - compute shader
-   1. `.geom` - geometry shader
-   1. `.tesc` - tesselation control shader
-   1. `.tese` - tesselation evaluation shader
-1. HLSL
-1. MSL
+1. `.frag` - fragment shader
+1. `.vert` - vertex shader
+1. `.comp` - compute shader
+1. `.geom` - geometry shader
+1. `.tesc` - tesselation control shader
+1. `.tese` - tesselation evaluation shader
+
+All you need to do is create a file with the given file extension in the `Content/` directory and it will automatically be compiled!
+# Debugging
+## CLI
+Additionally to any of the flags to the CLI you can also provide a debug boolean. This boolean can be used to show reflection information needed to debug shaders. This flag can be provided by appending to your call to the CLI `--debug`
+## Code
+In the engine itself you can define the field `shaderDebug` [EngineInitInfo]() struct to true

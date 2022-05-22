@@ -34,4 +34,8 @@ After the install script is finished you can now create your project. To create 
 3. Wait
 4. If there was an error read the error log and go to [Troubleshooting](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Install-guide/_edit#troubleshooting)
 ## Troubleshooting
-Coming soon!
+### Visual Studio: Command Line error /02 and /RTC1 options are incompatible
+This is a very common generation error, to fix it right click on the `UntitledVulkanGameEngine` project in the `Solution Explorer` and click the `Properties` button. 
+
+Next navigate to the `C/C++` section, expand the list and click on the `Code Generation`. Inside the list view you should see a setting called `Basic Runtime Checks`, which you need to set to `Default`
+![image](https://user-images.githubusercontent.com/40400590/169692438-93c1015e-53f8-4a3e-8e87-4a9fc568df56.png)

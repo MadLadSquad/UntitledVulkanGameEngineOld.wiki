@@ -20,8 +20,3 @@ The shader compiler can get the following shader formats as input:
 1. `.tese` - tesselation evaluation shader
 
 All you need to do is create a file with the given file extension in the `Content/` directory and it will automatically be compiled!
-# Debugging
-## CLI
-Additionally to any of the flags to the CLI you can also provide a debug boolean. This boolean can be used to show reflection information needed to debug shaders. This flag can be provided by appending to your call to the CLI `--debug`
-## Code
-In the engine itself you can define the field `shaderDebug` [EngineInitInfo]() struct to true

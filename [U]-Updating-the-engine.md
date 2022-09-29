@@ -6,6 +6,7 @@ To update the engine you first need to run the `update-engine.sh` script. It wil
 
 ## Additional instructions for Windows users
 Due to the way that Windows works symbolic links don't work at the moment so you need to copy the `Engine/`, `UVKShaderCompiler/` and `UVKBuildTool` folders into your project's directory. Additionally you might need to update the `Content/` and `Config/` folders for your project
+
 # Project specific instructions
 To update your projects you need to navigate into the `UVKBuildTool` to regenerate your files since there can be changes to the `CMakeLists.txt` and others.
 

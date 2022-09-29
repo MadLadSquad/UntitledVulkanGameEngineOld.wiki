@@ -2,6 +2,7 @@ The `InitInfo` struct is a member of the `GameInstance`, and it handles informat
 1. `ShaderConstantStruct shaderConstantStruct`
 1. `ShaderMutableStruct shaderMutableStruct`
 1. `ShaderPushConstant shaderPushConstant`
+
 # Shader structs
 ## Theory
 The `ShaderConstantStruct` is a struct that contains constant variables for the shaders which are deployed using a uniform buffer(Go to the developer section to learn more!). We say constants but to clarify they are values that are the same across all objects using the shader which means that you can change the values, but those values will change to be the same for all objects
@@ -9,6 +10,7 @@ The `ShaderConstantStruct` is a struct that contains constant variables for the 
 The `ShaderPushConstant` struct defines a push constant(Got to the developer section to learn more). Push constants are small packets of data, with a maximum size of 128bits(16bytes) that can be sent to the given shader with low overhead. Unlike the `ShaderConstantStruct`, they are unique per object.
 
 The `ShaderMutableStruct` struct defines a dynamic uniform buffer(Go to the developer section to learn more). They're like push constants in the way that their data is unique per object. The differences are that they are higher overhead and are not limited in size.
+
 ## Creating the structs
 To create the structs, declare new structs to derive from the base ones in the header of your `GameInstance`, like this:
 ```cpp
@@ -46,6 +48,7 @@ initInfo.shaderPushConstant =
 };
 ```
 and change your shader code accordingly
+
 ## Developer
 The shader structs are an abstraction on top of the basic Vulkan shader layout. The `ShaderConstantStruct` being a Uniform Buffer is required because we have a very limited number of Uniform Buffers available on the GPU, so we cannot make one that's unique to every object. So we just create a single Uniform Buffer to hold all constants
 

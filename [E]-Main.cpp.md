@@ -30,14 +30,18 @@ int main(int argc, char** argv)
     UVK::Renderer(UVK::global.currentLevel, bUsesEditor);
 }
 ```
+
 ## Includes
 1. Includes every file from the engine by calling `#include <Engine.hpp>`
 2. Includes the startup level class for later use
 3. Includes the game instance
+
 ## CLI arguments
 The engine accepts CLI arguments like `--editor`. These arguments are only available in developer mode so if the application is packaged for production it won't contain any of the functionality they provide
+
 #### --editor
 The `--editor` flags the `bool bUsesEditor` variable to true therefore enabling the editor
+
 ## Native scripting
 The following lines:
 ```cpp
@@ -53,6 +57,7 @@ Allocate the variables needed to set up native scripting
 3. The instance of the `UVK::StartupLevel` class is set as the current level
 4. A new game instance is allocated
 5. The pointer to the newly created game instance is set as the global instance
+
 ## The last 2 lines
 The last 2 lines listed below
 ```cpp

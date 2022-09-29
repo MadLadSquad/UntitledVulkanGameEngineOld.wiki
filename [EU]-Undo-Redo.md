@@ -49,6 +49,7 @@ After you are done configuring the `Transaction` struct you can now call `push`
 StateTracker::push(transaction);
 ```
 Now every time someone presses the undo or redo buttons/key combinations those changes and be undone and redone
+
 ## Additional info for engine developers
 The state tracker handles undo/redo by having 3 arrays. The first array contains all of the stored transactions until it they need to be overridden. 
 

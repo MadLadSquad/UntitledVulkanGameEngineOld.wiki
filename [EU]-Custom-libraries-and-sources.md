@@ -1,9 +1,12 @@
 The `UVKBuildTool` now outputs custom `CMakeLists.txt` files to enable adding additional libraries and sources into the projects defined.
+
 # Getting started
 ## GUI
 Open the settings menu, located on the top headerbar, select the `Game Settings` option and use the `Add library` button, then follow the steps
+
 ## Manual
 Open up your `uvproj.yaml` file to edit it
+
 ### Adding include directories
 Example:
 ```yaml
@@ -14,6 +17,7 @@ additional-include-directories:
     - test/include
 ```
 Under the `additional-include-directories` we specify the target compilers and under each compiler we list the paths as strings
+
 ### Adding subdirectories
 If a library you're linking contains a `CMakeLists.txt` file, you can add it as a subdirectory using the following syntax
 ```yaml
@@ -24,6 +28,7 @@ additional-subdirectories:
     - "test/cmake"
 ```
 Here, we again use the syntax of specifying the compilers and listing the path for each compiler
+
 ### Link libraries
 To add a library name to be linked to a target we use the following syntax
 ```yaml
@@ -40,6 +45,7 @@ additional-link-libraries:
       modded-wrapper: true
 ```
 Here, under every compiler, a target with a name is defined, the name of the target should be the name of the library you're trying to link with. The remaining options are the targets to link the library to. The `engine` tag also includes the game because they are 1 library
+
 ### Source and header libraries
 Here is an example:
 ```yaml

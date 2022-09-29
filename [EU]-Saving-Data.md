@@ -9,8 +9,10 @@ static void saveKeybindSettings(); // saves the game's keybinding settings, save
 static void saveWindowSettings(); // saves the settings about the winddow, saved to `Config/Editor/Window.yaml`
 static void saveWindowAndKeybindSettings(); // saves the window and keybind settings
 ```
+
 ## Reading
 Reading is done automatically when you re-open the application
+
 # Levels
 ## Saving
 To save a level you can use the
@@ -18,6 +20,7 @@ To save a level you can use the
 static void save(String location);
 ```
 function to save a level to a specific location
+
 # Other
 Currently the engine doesn't restrict saving/reading data from disc. It's up to the developer to choose a a library or approach that fits the application's needs. For most internal operations the engine uses `YAML` files due to their readability and them being easy for humans to merge unlike formats like `JSON`. 
 ***

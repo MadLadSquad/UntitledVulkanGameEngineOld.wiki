@@ -70,5 +70,6 @@ actor.destroy();
 ***
 
 Now that you have learnt how to use the ECS you can begin learning about all the component types the engine supports
+
 ## Additional information for game developers
 You may already know this but this game engine uses the `entt` entity component system library under the hood. This means that the whole actor API is just a light wrapper around `entt`

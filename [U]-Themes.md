@@ -1,5 +1,6 @@
 ## Creating the theme file
 You can create a theme file either by using the editor or by doing it by hand
+
 ### Editor
 1. Go to the `Top bar`
 2. Click on `Settings`
@@ -10,6 +11,7 @@ You can create a theme file either by using the editor or by doing it by hand
 7. The file will be saved under your project's directory's `Config/Settings/`
 8. Open `Config/Settings/Renderer.yaml` and type in the name of the config file(excluding file extension)
 9. Load up the editor again
+
 ### By hand
 1. Create a file with the name of the theme and an extension of `.uvktheme`
 2. Edit values with every YAML sequence of 4 members being mapped to `RGBA`, Example:

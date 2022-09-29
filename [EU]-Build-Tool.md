@@ -1,6 +1,8 @@
 The BuildTool is a tool used to generate source files, build system files, production builds and asset archiving(not yet implemented)
+
 ## Editor
 There are a lot of editor interfaces for the BuildTool and most users will only use the `--install` and `--generate` arguments
+
 ## CLI
 You can go to `UVKBuildTool/build/` and run `--help` to see all of the available commands
 ```
@@ -17,13 +19,18 @@ You can go to `UVKBuildTool/build/` and run `--help` to see all of the available
   --game-instance <name> <path containing a project file> 
   --level <name> <path containing a project file> 
 ```
+
 ### --generate
 Regenerates all the needed generated files
+
 ### --install
 Same as `--generate` but will also create the game instance and StartupLevel
+
 ### --actor
 The `--actor` argument requires a name for the class and either `--add` or `--remove` arguments
+
 ### --build
 More details about the `--build` argument can be found [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Production-export)
+
 ### Everything else
 Every other command creates a given source file from a name

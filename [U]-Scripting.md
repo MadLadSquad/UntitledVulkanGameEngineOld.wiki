@@ -7,6 +7,7 @@ Use this as a roadmap for learning scripting
 6. [Scriptable Objects](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Scriptable-Objects)
 7. [Player state](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Player-state)
 8. [Game state](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Game-State)
+
 ## Theory
 But before heading into creating your first level you need to learn some theory about the event system.
 
@@ -17,17 +18,22 @@ virtual void beginPlay();
 virtual void endPlay();
 ```
 These functions be automatically called in the appropriate scenarios.
+
 #### tick
 The tick function will get called every frame until the death of the given class
+
 #### beginPlay
 The beginPlay function will only be called when the class is created for the first time
+
 #### endPlay
 The endPlay function will only be called when the class is near destruction for the reasons listed below
 1. A level was opened
 2. The application was closed
 3. The given class had to be replaced by another
+
 #### Constructor and Destructor
 The constructor should only be used for initialization of variables or for functionality that isn't dependent on the engine's features. The destructor should only free memory or reset variables to some value. For any other functionality related to any engine feature use the begin and end events
+
 ### Hierarchy
 The hierarchy of classes looks like this:
 ![Hierarchy](https://cdn.discordapp.com/attachments/789935499706892341/879757157036339240/unknown.png)

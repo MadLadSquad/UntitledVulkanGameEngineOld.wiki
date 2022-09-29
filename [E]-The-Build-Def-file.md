@@ -1,4 +1,5 @@
 The `BuildDef.hpp` file is an automatically generated file mostly used in generating production copies of your project. There are currently only 2 possible definitions available to define in the `BuildDef.hpp` file
+
 ## PRODUCTION
 The `PRODUCTION` macro specifies if the project is compiled for production. In normal use this macro should be explicitly undefined like this
 ```cpp
@@ -15,4 +16,3 @@ The `DEVELOPMENT` macro will activate the developer mode that should only be use
 - The Vulkan validation layers
 - Debug entities and actors
 - Debug stats
-

@@ -1,4 +1,4 @@
-Because the engine uses the Vulkan API, we are required to precompile the shader files to a bytecode intermediate format. This format is called SPIR-V, and shaders are compiled by the `UVKShaderCompiler`.
+Because the engine uses the Vulkan API, we are required to precompile the shader files to a bytecode intermediate format. This format is called SPIR-V. We use the `UVKShaderCompiler` as a CLI tool/library to handle compilation and recompilation of shaders
 
 The `UVKShaderCompiler` can either be invoked by the game engine at runtime when changes to the shaders are found, or by using the `UVKShaderCompiler` executable. 
 

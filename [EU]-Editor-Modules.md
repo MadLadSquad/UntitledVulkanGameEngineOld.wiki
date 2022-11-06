@@ -1,5 +1,3 @@
-> Feature currently in beta due to it being only available for use with dear imgui
-
 Editor modules are a way to extend the editor with custom tools
 
 ## Module types

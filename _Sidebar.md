@@ -34,7 +34,6 @@
 - Engine developer and contributor resources
   - [Actor list](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BE%5D-Actor-List)
   - [Core files](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BE%5D-Core-files)
-  - [Events](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BE%5D-Events)
   - [Internal classes](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BE%5D-Internal-classes)
   - [Main.cpp](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BE%5D-Main.cpp)
   - [Build Def file](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BE%5D-The-Build-Def-file)

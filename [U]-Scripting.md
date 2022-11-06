@@ -11,13 +11,13 @@ Use this as a roadmap for learning scripting
 ## Theory
 But before heading into creating your first level you need to learn some theory about the event system.
 
-The classes in the list above are what we refer to as gameplay classes. Every gameplay class has 1 thing in common with the others and that is the event functions listed below:
+The classes in the list above are what we refer to as gameplay classes. Every gameplay class has 1 thing in common with all others, the common event functions listed below below:
 ```cpp
 virtual void tick(float deltaTime);
 virtual void beginPlay();
 virtual void endPlay();
 ```
-These functions be automatically called in the appropriate scenarios.
+These functions are going to be called automatically when needed
 
 #### tick
 The tick function will get called every frame until the death of the given class
@@ -26,13 +26,15 @@ The tick function will get called every frame until the death of the given class
 The beginPlay function will only be called when the class is created for the first time
 
 #### endPlay
-The endPlay function will only be called when the class is near destruction for the reasons listed below
+The endPlay function will only be called when the class is near destruction, for the reasons listed below
 1. A level was opened
 2. The application was closed
 3. The given class had to be replaced by another
 
 #### Constructor and Destructor
-The constructor should only be used for initialization of variables or for functionality that isn't dependent on the engine's features. The destructor should only free memory or reset variables to some value. For any other functionality related to any engine feature use the begin and end events
+The constructor should only be used for initialization of variables or for functionality that isn't dependent on the engine's features, while the destructor needs to be able to fully reset the class. You ***ABSOLUTELY NEED*** to make sure your destructor leaves your class in the same state as it would be if it were created as a new variable. Additionally make sure you're not executing heavy and slow operations. 
+
+For performance reasons the engine preinitializes and instance of every gameplay class. The `UVKBuildTool` takes care of generating code that initializes all the gameplay classes on the stack. This way we have most of our internal data stored as stack pointers, instead of as heap allocated ones. Essentially this moves all data from the gameplay classes closer to the CPU cache and makes read/write/access operations significantly faster. Due to this however, we cannot trivially delete classes as we could with heap allocated data and are forced to essentially reuse old classes if needed, which is why we need you to fully clean up all your data
 
 ### Hierarchy
 The hierarchy of classes looks like this:

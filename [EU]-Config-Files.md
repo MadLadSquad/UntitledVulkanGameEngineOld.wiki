@@ -47,8 +47,11 @@ filesystem-max-preview-files: 64
 ## Themes
 For themes look [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Themes)
 
-# Project file
+## Project file
 For the project file(uvproj.yaml) look [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-The-project-file(uvproj.yaml))
 
 ## Localisation
 For localisation look [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Localisation)
+
+## Layout files
+Dear ImGui uses an editor layout file to store data for placement of Windows, there are 2 layouts, the `DefaultLayout.ini` and the `FallbackLayout.ini` stored under the `Config/Engine/` directory. Using the `editor-layout-location` field in the `Editor.yaml` file you can change the location of the layout file

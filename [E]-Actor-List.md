@@ -25,4 +25,4 @@ We know that the gameplay programmers won't create their `Scriptable Object` fro
 At this point all that is left is for the user to do is recompile the engine. Because the `BuildTool` updated that macro the code generated in `ActorManager.cpp` is updated to add the newly generated `Scriptable Object` to the set which results in the events being called at the appropriate places
 
 ## Performance
-This method is way more performant than any other since it only really gets hindered by the heap allocations(we can't control that since we need to store derivatives of `Scriptable Object` which can only be done by using pointers)
+This method has almost no performance costs due to the fact that it's equivalent to instantiating stack variables in the entry point and pushing their pointers to an array

@@ -12,9 +12,15 @@ As said previously the game instance contains 2 out of the 3 universal events
 
 But it also contains a third event used for editor modules called `onEventInitEditorModules`. Here you can call any function to activate an editor module. More documentation on editor modules can be found [here](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BBEU%5D-Editor-Modules)
 
-## Functions
+## Functions and variables
 ### Exit
-Closes the application
+The `exit` function closes the application
+
+### currentLevel
+The static `currentLevel` function returns a pointer to the currently open level
+
+### initInfo
+The initInfo member variable contains a bunch of data that serves as a type of config that the engine uses on startup. You can learn more in [this wiki entry](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Init-info)
 
 ## Casting
 You can use the standard casting function to cast a generic pointer to a pointer of it's base type

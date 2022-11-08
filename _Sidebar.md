@@ -15,14 +15,14 @@
   - [Config files](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Config-Files)
   - [Folders](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Folders)
   - [Init info](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Init-info)
-  - [User Interface](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BBU%5D-User-Interface)
+  - [User Interface](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-User-Interface)
   - [Updating the engine](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Updating-the-engine)
-  - Interfaces:
-    - [Windows and Input](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Windows-and-Input)
+  - [Interfaces](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/Interfaces):
+    - [Window, Renderer and Input](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Windows,-Renderer-and-Input)
   - [The shader compiler](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-The-shader-compiler)
   - [Localization](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Localisation)
 - Advanced concepts
-  - [Editor Modules](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BBEU%5D-Editor-Modules)
+  - [Editor Modules](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Editor-Modules)
   - [Undo Redo](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Undo-Redo)
   - [Mod support](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Mod-Support)
   - [Production export](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Production-export)

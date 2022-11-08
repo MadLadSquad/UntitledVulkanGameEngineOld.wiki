@@ -46,6 +46,9 @@ the return value can be used to check for input events. The `getKey` function on
 #### getAction
 Given a string containing the name of an action the `const InputAction& getAction(const std::string& name)` function reference to an input action if one is found, if not then the engine will respond with an error message in the console and will crash the application. If the input was valid an `InputAction` will be returned which can be used to check for the same input events as the `getKey` function. Additionally input actions can be rebound to any key on the keyboard but are still layout independent
 
+#### getActions
+Returns the list of all currently active input actions
+
 #### getMousePositionChange
 The `FVector2 getMousePositionChange()` function returns an `FVector2` containing the change of the mouse position between the current and previous frame
 

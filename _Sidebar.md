@@ -1,3 +1,4 @@
+- [Home](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki)
 - Beginner concepts
   - [Install guide](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Install-guide)
   - [Build Tool](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Build-Tool)

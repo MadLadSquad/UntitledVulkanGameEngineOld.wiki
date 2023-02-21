@@ -7,7 +7,7 @@ You can create a theme file either by using the editor or by doing it by hand
 3. Click on `Theme Editor`
 4. Manipulate the settings
 5. Optionally: Select a font from `Content/`
-6. Once you are ready to save choose the name of the file
+6. Once you are ready to save, choose the name of the file
 7. The file will be saved under your project's directory's `Config/Settings/`
 8. Open `Config/Settings/Renderer.yaml` and type in the name of the config file(excluding file extension)
 9. Load up the editor again

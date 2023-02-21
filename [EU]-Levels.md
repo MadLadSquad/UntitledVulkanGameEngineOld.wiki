@@ -85,7 +85,7 @@ static void open(String location)
     };
 }
 ```
-function a global variable of type `std::function`, member of the `UVK::UVKGlobal` class, is assigned to a lambda. The following lambda only needs to capture the `location` variable, since that is the only thing the function needs. After it is assigned, the function will be called next frame. 
+function, a global variable of type `std::function`, member of the `UVK::UVKGlobal` class, is assigned to a lambda. The following lambda only needs to capture the `location` variable, since that is the only thing the function needs. After it is assigned, the function will be called next frame. 
 
 When the lambda is executed 6 things will happen
 1. The end event for the current level will be called

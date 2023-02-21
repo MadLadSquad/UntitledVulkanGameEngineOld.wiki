@@ -17,7 +17,7 @@ Semantically, the game mode should be used to store the rules of the game and po
 The game mode class provides a `static Pawn* getPawn(GameMode* gameMode)` function to easily access the pawn without navigating down the hierarchy
 
 ## Classes
-The game mode owns pointers to a `GameState`, `PlayerState` and a `PlayerController`. The same autohandle events apply here to call the events of all these classes
+The game mode owns pointers to a `GameState`, `PlayerState` and a `PlayerController`. The same "autohandle" events apply here to call the events of all these classes
 
 ## Casting
 You can use the standard `cast` function to cast a pointer to a game mode to its original type, like this

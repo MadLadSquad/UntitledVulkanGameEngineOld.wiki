@@ -20,6 +20,7 @@ msaa-samples: 32
 sample-rate-shading: true
 sample-rate-shading-mult: 0.5
 ```
+
 1. The `theme` field determines the theme file location counted from `Config/Settings/`
 2. The `v-sync` field enables/disables v-sync
 3. The `v-sync-immediate` field changes the Vulkan presentation mode to FIFO Relaxed
@@ -37,6 +38,7 @@ filesystem-file-thumbnail-size: 50.0
 filesystem-using-previews: false
 filesystem-max-preview-files: 64
 ```
+
 1. The `max-saved-transactions` field sets the maximum number of actions saved before the undo/redo buffer starts removing old ones
 1. The `editor-layout-location` field is a string with a path to a layout file, the extension for layout files is always `.ini` so no need to specify it. Using this you can change your layout by just changing the string, the default, and fallback layouts can be found under the `Config/Engine/` directory
 1. The `filesystem-file-padding` field sets the padding between individual images in the filesystem widget

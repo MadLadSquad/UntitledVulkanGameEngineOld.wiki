@@ -1,5 +1,6 @@
 ## The UVK::Level class
 The `UVK::Level` class comprises 2 distinct code regions
+
 1. The 3 regular gameplay class events
 2. The level file handling.
 
@@ -88,6 +89,7 @@ static void open(String location)
 function, a global variable of type `std::function`, member of the `UVK::UVKGlobal` class, is assigned to a lambda. The following lambda only needs to capture the `location` variable, since that is the only thing the function needs. After it is assigned, the function will be called next frame. 
 
 When the lambda is executed 6 things will happen
+
 1. The end event for the current level will be called
 2. The heap memory for the current level will be freed
 3. A new level will be constructed and allocated to the heap from the type provided

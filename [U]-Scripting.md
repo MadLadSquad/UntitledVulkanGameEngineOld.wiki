@@ -1,4 +1,5 @@
 Use this as a roadmap for learning scripting
+
 1. [Levels](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BEU%5D-Levels)
 2. [Game Mode](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Game-mode)
 3. [Game Instance](https://github.com/MadLadSquad/UntitledVulkanGameEngine/wiki/%5BU%5D-Game-Instance)
@@ -27,6 +28,7 @@ The beginPlay function will only be called when the class is created for the fir
 
 #### endPlay
 The endPlay function will only be called when the class is near destruction, for the reasons listed below
+
 1. A level was opened
 2. The application was closed
 3. The given class had to be replaced by another

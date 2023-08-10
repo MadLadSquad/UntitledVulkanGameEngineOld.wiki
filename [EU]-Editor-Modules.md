@@ -2,12 +2,14 @@ Editor modules are a way to extend the editor with custom tools
 
 ## Module types
 There are 4 types of modules
+
 - Details Panel
 - Tools
 - Independent
 - Top Bar
 
 These modules are rendered using function pointers/lambdas containing calls to dear imgui
+
 - Details panel - requires a pointer to an actor as an argument
 - Tools - requires a tool flag as an argument
 - Independent - requires an info struct as an argument
@@ -53,6 +55,7 @@ The independent module function takes a name and an enabled boolean. The name is
 
 #### Tools module
 The tools module, takes an enum for the current tools' module type. Due to the fact that the tools' widget contains 3 views
+
 - Terrain editor
 - Object
 - Custom
@@ -61,6 +64,7 @@ the enum can be used to check if the current active view is one of the three
 
 ## Useful tools
 The engine comes with 2 additional dear imgui libraries
+
 - ImGuizmo - a gizmo for imgui
 - ImPlot - a library to display statistics using imgui
 

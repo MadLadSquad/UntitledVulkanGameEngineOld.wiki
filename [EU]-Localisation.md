@@ -26,6 +26,7 @@ These files are automatically indexed, so adding a new translation is as easy as
 
 ## Using localized strings
 The `Locale` interface contains a bunch of functions to interact with the localization system.
+
 - The `getLocaleName` function returns a string containing the short or long name of the provided locale. You can enable short text by setting the last parameter to true and vice-versa
 - The `getLocaleID` function takes a string formatted in the short locale form and returns the given locale
 - The `getLocaleString` function takes a string and a locale argument. On call, it fetches the translation of the string for the specified locale and returns it if valid

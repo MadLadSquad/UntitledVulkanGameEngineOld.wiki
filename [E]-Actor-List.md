@@ -2,6 +2,7 @@ The `Actor List` is a file header file located in `Generated/ActorList.hpp` it i
 
 ## Why
 The `Actor List` is needed to allow for gameplay programmers to have a better user experience when making actors. The main problem is that we don't want to use a scripting language for many reasons, including but not limited to:
+
 - Bloat
 - Performance problems
 - Time needs to be dedicated to learning the library's API
@@ -14,6 +15,7 @@ Since we are using C++ the engine cannot automatically instantiate every `Script
 
 ## How does it work
 We know that the gameplay programmers won't create their `Scriptable Object` from scratch, but will use the `UVKBuildTool CLI` or `GUI`. With that knowledge we do the following
+
 1. The `BuildTool` is executed, and we generate the regular `.hpp` and `.cpp` files.
 2. The `ActorList` is read and preprocessed
 3. An include statement is added to the bottom of the include chain

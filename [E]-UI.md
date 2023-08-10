@@ -1,5 +1,6 @@
 # Editor
 The Editor UI system works like this
+
 1. The engine runtime is initiated
 2. The editor is started (Editor.cpp)
 3. Resources such as textures and thumbnails are loaded (Editor.cpp)

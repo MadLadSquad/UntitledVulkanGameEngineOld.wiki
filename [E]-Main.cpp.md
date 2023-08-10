@@ -93,6 +93,7 @@ int main(int argc, char** argv)
 }
 ```
 Generally, both main files do the same thing
+
 1. Initialize startup settings
 1. Decide on whether to launch the editor or not
 1. Depending on the application type, whether to load mods

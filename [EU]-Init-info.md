@@ -1,4 +1,5 @@
 The `InitInfo` struct is a member of the `GameInstance`, and it handles information about how the engine should behave. Currently, it has the following fields:
+
 1. `ShaderConstantStruct shaderConstantStruct`
 1. `ShaderMutableStruct shaderMutableStruct`
 1. `ShaderPushConstant shaderPushConstant`

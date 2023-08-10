@@ -1,4 +1,5 @@
 To update the engine, you first need to run the `update-engine.sh` script. It will:
+
 1. Pull changes from git for the engine and its dependencies
 1. Update the git submodules for the engine and its dependencies
 1. Remove and pull the dependencies for `shaderc` in the `UVKShaderCompiler`

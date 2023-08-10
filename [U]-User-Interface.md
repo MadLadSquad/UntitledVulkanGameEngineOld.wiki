@@ -18,6 +18,7 @@ UI::addEvent([=](){
 });
 ```
 Now that you know how to add events, it's up to you to learn Dear ImGui and use it in your project and create great UIs using it! Don't worry, imgui is well documented, and you can find answers to many of your questions with just a simple google search! Documentation linked below:
+
 1. [The dear imgui wiki](https://github.com/ocornut/imgui/wiki)
 1. [The dear imgui demo UI](https://github.com/ocornut/imgui/blob/master/imgui_demo.cpp)
 

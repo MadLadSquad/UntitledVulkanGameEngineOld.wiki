@@ -4,6 +4,7 @@ From release alpha 1.0, a breaking change is introduced into the library in orde
 ![chart](https://user-images.githubusercontent.com/40400590/154113699-858e2e2c-a7e0-4cbd-8f64-60290c6c8a51.png)
 
 As you can see in the image, we use a mediator library to combine multiple mods together in a single package. This library is supposed to be compiled by the user with linking to all the needed mods. There are 4 main motivations behind this approach
+
 1. Enabling C++ mods and plugins(and all related benefits of them over a scripting language system)
 2. The ability to use mods even in a secure multiplayer game(mentioned below)
 3. Any clashes or event timing problems can be resolved within the mediator library

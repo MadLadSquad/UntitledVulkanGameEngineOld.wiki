@@ -5,6 +5,7 @@ The game instance is the first class to be created after the engine is started u
 
 ## Events
 As said previously, the game instance contains 2 out of the 3 universal events
+
 1. `beginPlay` - the "begin game" event
 2. `endPlay` - the "end game" event
 3. `init` - the "init" event is called as the first part of the events pipeline

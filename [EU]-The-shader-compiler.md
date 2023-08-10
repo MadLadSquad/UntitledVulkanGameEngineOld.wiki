@@ -9,12 +9,14 @@ In production because those hashes are not needed for validating the shaders, th
 
 # Using the CLI
 Since the `UVKShaderCompiler` provides a CLI interface, you can use it for manual compilation. There are 3 options
+
 1. `--help <directory to project>` - for help
 1. `--complete-regen <directory to project>` - for completely regenerating the cache
 1. `--compile <directory to project>` - for compiling the cache
 
 # Shader formats
 The shader compiler can get the following shader formats as input:
+
 1. `.frag` - fragment shader
 1. `.vert` - vertex shader
 1. `.comp` - compute shader

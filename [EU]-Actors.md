@@ -2,6 +2,7 @@
 Actors are objects that live in the scene and represent everything from a simple static cube to a host of a pawn.
 
 Actors are part of the engine's ECS(Entity Component System). There are a lot of great articles about ECS' but here is a summary
+
 1. The E stands for Entity. This is the object that is being manipulated, in our case Actors
 1. The C stands for Component. Components are attached to an entity and contain data about it
 1. The S stands for System. Systems are the code responsible for manipulating the data in the components.

@@ -4,9 +4,9 @@ The `UVK::GameMode` class is entirely owned by a level and contains pointers to 
 1. Generate a game mode using the Build Tool (for this example it's going to be called `GM`)
 2. Include the game mode header into your level's header
 3. In the constructor call, add the following line with the type of your game mode class as a template argument:
-```cpp
-gameMode = GameMode::makeGameMode<GM>();
-```
+    ```cpp
+    gameMode = GameMode::makeGameMode<GM>();
+    ```
 4. You have a game mode for your level
 
 ## Usage

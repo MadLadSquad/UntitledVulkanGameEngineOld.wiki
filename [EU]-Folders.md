@@ -1,5 +1,6 @@
 # Engine Folders
 What we define as engine folders are the folders that you get in your core engine directory. These folders are the following
+
 1. `.github`
 1. `Config`
 1. `Content`
@@ -28,6 +29,7 @@ The `UVKBuildTool` and `UVKShaderCompiler` folders contain the source code for t
 
 # Project folders
 These are the folders in any project.
+
 1. `Config`
 1. `Content`
 1. `Engine`
@@ -42,6 +44,7 @@ These are the folders in any project.
 The `Config` folder initially gets created as a copy of the template. It contains various config files your project can use!
 
 The folder contains 3 subdirectories, `Engine`, `Settings` and `Translations`, under `Settings` you can find different personalization settings like
+
 1. `Editor.yaml`
 1. `Renderer.yaml`
 1. `Window.yaml`

@@ -16,6 +16,7 @@ All the functions under the `URLL` namespace named and work like in Unix, so the
 
 ## dlsym
 There are currently 3 definitions of `dlsym`, all of them take a handle and a name
+
 1. Standard `dlsym` that returns a `void*` and only takes a handle and a name
 2. `std::function` variant that assigns the `void*` from `dlsym` to an `std::function`
 3. The templated variant, which casts the `void*` to the specified template type

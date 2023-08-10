@@ -8,6 +8,7 @@ The `Modded` executable is hardcoded to load the `ModLib` mediator library that 
 
 # Wrapper
 Since the new wrapper executables now exists, you can write code for them under the `WrapperSource` directory where the files `Wrapper.cpp` and `Wrapper.hpp` are defined. The 2 functions there are called inside the executables, in them, you call any functionality that you want to be executed before the whole engine launches, here are some examples:
+
 1. Verifying the integrity of the libraries
 1. Connecting to the game's servers
 1. Checking for an update of the game

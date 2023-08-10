@@ -14,6 +14,7 @@ SCRIPTABLE_OBJECT_ACTIVITY_FLAG_DISABLED
 SCRIPTABLE_OBJECT_ACTIVITY_FLAG_ACTIVE
 SCRIPTABLE_OBJECT_ACTIVITY_FLAG_INACTIVE 
 ```
+
 1. Active - uses the regular events
 2. Inactive - uses the inactive events
 3. Disabled - no events are called

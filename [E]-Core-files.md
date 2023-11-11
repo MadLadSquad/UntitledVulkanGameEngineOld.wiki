@@ -1,8 +1,9 @@
 ## Core.hpp
-Contains includes to all core dependencies of the Engine components
+Contains include statements to all core dependencies of the Engine components
 
 ## Global.hpp
-Contains the `global` global variable, and it's corresponding class `UVK::UVKGlobal` which manage the entire global state of the engine
+Contains the `global` global variable, and it's corresponding class `UVK::UVKGlobal` which manage the entire 
+global state of the engine
 
 ## Defines.hpp
 Contains all pre-processor definitions and macros
